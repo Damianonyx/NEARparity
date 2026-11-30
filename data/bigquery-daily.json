@@ -758,7 +758,14 @@
     "ef20fbab74db18858efe6b3103b8df9d6ed82a254f7845e9864bd9089056d0aa": "2026-11-28",
     "b01755f3f91f0b86650ae2d549445ce632ff44b4ddfdbcfe1670eb76c6b416b2": "2026-11-28",
     "c4883c90f2a83e1fd9b1312cd7c0bb049d064c3fe9d0e7331b298b53a95c5683": "2026-11-28",
-    "040cbbad8ca15833f97d4ea20a4445c510d967e9500eeeece791105893ceaed2": "2026-11-28"
+    "040cbbad8ca15833f97d4ea20a4445c510d967e9500eeeece791105893ceaed2": "2026-11-28",
+    "f2334afab1da0190a50d592292af01e31f6f94228ebea17473002baeeb8b4a17": "2026-11-29",
+    "3898519fc45c0d6cf23683e05194554b6e1b04f12a6ed07c9e77b43ec6f9c8b7": "2026-11-29",
+    "b444197a5a14ce20ae519c3bbdc303f097eb5dcbac0d6fac1286a3257abb6437": "2026-11-29",
+    "10cc8369f96e6854de6bee14828dda02087aa0ff65272165bcc798df3534294f": "2026-11-29",
+    "f999bd342460cadd8ebd05ff4268486e883b6ffb61c8be1ff0489530b5c4660c": "2026-11-29",
+    "0942deca866bb3cf7195161afa6b977d3152d9a64805e4cd71c626e4c3bbba48": "2026-11-29",
+    "b0dcf0bbc78c9cfa7d82d4160b0af29453d8917da60e88c90595dbb3b9fc15a5": "2026-11-29"
   },
   "days": {
     "2026-10-15": {
@@ -1075,11 +1082,18 @@
       "swaps": 2,
       "bought_yocto": "171687613663022887512714509",
       "sold_yocto": "0"
+    },
+    "2026-11-29": {
+      "withdrawals": 19,
+      "withdrawn_yocto": "14618762953663679450148675329",
+      "swaps": 0,
+      "bought_yocto": "0",
+      "sold_yocto": "0"
     }
   },
-  "last_day": "2026-11-28",
+  "last_day": "2026-11-29",
   "description": "Daily on-chain buyback trace from the BigQuery public NEAR dataset (scripts/lib/bigquery.mjs, DAILY_TRACE_SQL). Amounts are yoctoNEAR integer strings.",
   "dataset": "bigquery-public-data.crypto_near_mainnet_us",
-  "updated_at": "2026-11-29T14:30:35.873Z",
-  "latest_block_utc": "2026-11-29T13:59:59.000Z"
+  "updated_at": "2026-11-30T17:22:52.920Z",
+  "latest_block_utc": "2026-11-30T16:59:59.000Z"
 }
