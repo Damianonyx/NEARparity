@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T05:32:12.906Z",
+  "generated_at": "2026-12-03T15:53:50.395Z",
   "last_successful_refresh": "2026-11-21T20:06:36.546Z",
   "partial_refresh": true,
   "failed_groups": {
@@ -12,7 +12,7 @@
     ]
   },
   "health": {
-    "consecutive_partial_runs": 21,
+    "consecutive_partial_runs": 22,
     "rpc_fallback_calls_served": 0
   },
   "window": {
@@ -344,7 +344,7 @@
     },
     "epoch_checks": {
       "status": "flagged",
-      "epochs_checked": 1012,
+      "epochs_checked": 1014,
       "epochs_flagged": 1,
       "flagged": [
         {
@@ -384,7 +384,7 @@
       "change_pct": 0.08720917782322055
     },
     "intents_gross_fees": {
-      "value": 7954836,
+      "value": 8126438,
       "unit": "USD",
       "period_start": "2026-11-03T00:00:00.000Z",
       "period_end": "2026-12-03T00:00:00.000Z",
@@ -397,7 +397,7 @@
       "days_present": 30
     },
     "intents_net_revenue": {
-      "value": 1598072,
+      "value": 1598917,
       "unit": "USD",
       "period_start": "2026-11-03T00:00:00.000Z",
       "period_end": "2026-12-03T00:00:00.000Z",
@@ -410,7 +410,7 @@
       "days_present": 30
     },
     "intents_holders_revenue": {
-      "value": 1598072,
+      "value": 1598917,
       "unit": "USD",
       "period_start": "2026-11-03T00:00:00.000Z",
       "period_end": "2026-12-03T00:00:00.000Z",
@@ -423,7 +423,7 @@
       "days_present": 30
     },
     "net_revenue_capture_rate": {
-      "value": 3.771788330280368,
+      "value": 3.7737827092189185,
       "unit": "basis points",
       "period_start": "2026-11-03T00:00:00.000Z",
       "period_end": "2026-12-03T00:00:00.000Z",
@@ -471,10 +471,10 @@
       "reported_by": "DefiLlama"
     },
     "price_current": {
-      "value": 3.1515,
+      "value": 3.4875,
       "unit": "USD",
-      "period_start": "2026-12-03T05:31:49.000Z",
-      "period_end": "2026-12-03T05:31:49.000Z",
+      "period_start": "2026-12-03T15:51:54.000Z",
+      "period_end": "2026-12-03T15:51:54.000Z",
       "source": "DefiLlama coins API: https://coins.llama.fi/prices/current/coingecko:near",
       "method": "Latest price for coingecko:near.",
       "status": "measured",
@@ -483,7 +483,7 @@
       "reported_by": "DefiLlama"
     },
     "buyback_proxy_near": {
-      "value": 485799.2745930966,
+      "value": 486068.16130412876,
       "unit": "NEAR",
       "period_start": "2026-11-03T00:00:00.000Z",
       "period_end": "2026-12-03T00:00:00.000Z",
@@ -609,7 +609,7 @@
       }
     },
     "coverage_proxy": {
-      "value": 0.18087541570370888,
+      "value": 0.18097552905953035,
       "unit": "ratio",
       "period_start": "2026-11-03T00:00:00.000Z",
       "period_end": "2026-12-03T00:00:00.000Z",
@@ -726,14 +726,14 @@
     "label": "Conditional scenario under the stated assumptions. Not a prediction and not a supply-neutrality threshold.",
     "defaults": {
       "daily_issuance_near": 89527.41913599469,
-      "price_usd": 3.1515,
-      "net_revenue_capture_bps": 3.771788330280368,
+      "price_usd": 3.4875,
+      "net_revenue_capture_bps": 3.7737827092189185,
       "buyback_allocation_pct": 100,
       "observed_avg_daily_volume_usd": 141230265.33333334
     },
     "default_result": {
       "finite": true,
-      "value": 748042139.9631261,
+      "value": 827357848.3309253,
       "reason": null
     },
     "period_start": "2026-11-03T00:00:00.000Z",
@@ -1694,7 +1694,7 @@
       "issuance_near": 357318.9033878224,
       "supply_change_near": 354149.7496802357,
       "derived_burns_near": 3169.153707586672,
-      "buyback_proxy_near": 66999.51776553018,
+      "buyback_proxy_near": 67268.40447656237,
       "buyback_proxy_status": "proxy",
       "wallet_net_near": 49485.55483149516,
       "wallet_internal_near": 0,
@@ -1714,7 +1714,7 @@
     "period_end": "2026-12-03T00:00:00.000Z",
     "source": "https://api.nearblocks.io/v1/account/buybacks.multisignature.near/txns?per_page=100",
     "complete_history": true,
-    "receipts_cached": 3895,
+    "receipts_cached": 3948,
     "ft_events_cached": 2,
     "first_receipt_time": "2026-03-18T12:42:28.722Z",
     "inbound_count": 473,
@@ -1747,7 +1747,7 @@
   },
   "official_dashboard": {
     "source": "NEAR revenue dashboard (official): https://revenue.near.org/",
-    "fetched_at": "2026-12-03T05:32:03.603Z",
+    "fetched_at": "2026-12-03T15:53:44.078Z",
     "wallet_breakdown": [
       {
         "account": "fefundsadmin.sputnik-dao.near",
@@ -1771,15 +1771,15 @@
       "share_pct": 43.4
     },
     "onchain_now": {
-      "block_height": 227321462,
-      "block_time": "2026-12-03T05:31:53.744Z",
-      "total_near": 2525989.214397362,
-      "native_near": 2525989.214397362,
+      "block_height": 227385035,
+      "block_time": "2026-12-03T15:53:38.346Z",
+      "total_near": 2561836.9328408525,
+      "native_near": 2561836.9328408525,
       "wnear_near": 0,
       "intents_wnear_near": 0,
       "staked_near": 0
     },
-    "difference_near": 498712.3769949558,
+    "difference_near": 534560.0954384464,
     "note": "The dashboard attributes captured revenue to wallets; on-chain holdings can differ (other inflows, outflows, timing). Neither figure alone proves purchases."
   },
   "onchain_trace": {
