@@ -2,7 +2,7 @@
   "description": "Per-epoch mint measured at each epoch boundary: supply(first block) − supply(previous block) + burns in the first block. yoctoNEAR strings.",
   "source": "https://archival-rpc.mainnet.fastnear.com",
   "backfill_from": "2026-02-01T00:00:00.000Z",
-  "updated_at": "2026-12-05T21:17:25.773Z",
+  "updated_at": "2026-12-06T14:39:37.484Z",
   "records": [
     {
       "epoch_id": "ADLaJWxTLzoxLgv9j7Bd1ZS96FHTqJbCn3mYTxzaEAkA",
@@ -19577,6 +19577,65 @@
       "total_supply_start": "1313569804052382594293371225572713",
       "boundary_block_burnt": "14547916541283300000000",
       "mint_yocto": "25687730553686234370242614898",
+      "max_inflation_rate": [
+        1,
+        40
+      ],
+      "protocol_version": 88,
+      "max_inflation_rate_sampled": true
+    },
+    {
+      "epoch_id": "FE4kWD7Zexm9QXqUz1iFUY5e4LDxmTG9UfKPmJG7qEma",
+      "start_height": 227721137,
+      "start_hash": "34B7iT7pJQ3BPND4yQbusUsfZ5WvsjBs3Bxc9hhLGY1z",
+      "start_time": "2026-12-05T21:59:08.786Z",
+      "start_timestamp_ns": "1796507948786030111",
+      "prev_height": 227721136,
+      "prev_hash": "FyAa3WZD9mQP8j1EAzyk7yGHYgCNDmqqsviJi7cifRB6",
+      "prev_time": "2026-12-05T21:59:08.257Z",
+      "prev_next_epoch_id": "FE4kWD7Zexm9QXqUz1iFUY5e4LDxmTG9UfKPmJG7qEma",
+      "total_supply_prev": "1313569395193588483796427025572714",
+      "total_supply_start": "1313595037934760468395205022215167",
+      "boundary_block_burnt": "5585749284356600000000",
+      "mint_yocto": "25642746757733883134596642453",
+      "max_inflation_rate": [
+        1,
+        40
+      ]
+    },
+    {
+      "epoch_id": "FyAa3WZD9mQP8j1EAzyk7yGHYgCNDmqqsviJi7cifRB6",
+      "start_height": 227764337,
+      "start_hash": "B9cPjKqiTZgrE337xHAtmWFYgQyqor3dxEh6TawsCvVk",
+      "start_time": "2026-12-06T04:44:36.965Z",
+      "start_timestamp_ns": "1796532276965164767",
+      "prev_height": 227764336,
+      "prev_hash": "DWKRuooXfjeX56UJVoWpPrY9Sd7Daxv7p8cG9jZUqfQu",
+      "prev_time": "2026-12-06T04:44:36.384Z",
+      "prev_next_epoch_id": "FyAa3WZD9mQP8j1EAzyk7yGHYgCNDmqqsviJi7cifRB6",
+      "total_supply_prev": "1313594793556350187771136422215167",
+      "total_supply_start": "1313620107073874455016478306582860",
+      "boundary_block_burnt": "697538655239300000000",
+      "mint_yocto": "25313518221805900581184367693",
+      "max_inflation_rate": [
+        1,
+        40
+      ]
+    },
+    {
+      "epoch_id": "DWKRuooXfjeX56UJVoWpPrY9Sd7Daxv7p8cG9jZUqfQu",
+      "start_height": 227807537,
+      "start_hash": "FYgB8WVthUbBAGYR6pyEq2jQbX8DQhijETkmSABFBz2n",
+      "start_time": "2026-12-06T11:33:25.697Z",
+      "start_timestamp_ns": "1796556805697031342",
+      "prev_height": 227807536,
+      "prev_hash": "2vWyvWw9uCMkFHYG99euAPpWPWArniAm9uuBkEgtux2U",
+      "prev_time": "2026-12-06T11:33:25.300Z",
+      "prev_next_epoch_id": "DWKRuooXfjeX56UJVoWpPrY9Sd7Daxv7p8cG9jZUqfQu",
+      "total_supply_prev": "1313619867581240420954380906582860",
+      "total_supply_start": "1313645367319345181303319886158212",
+      "boundary_block_burnt": "3143966945539500000000",
+      "mint_yocto": "25499741248727294478479575352",
       "max_inflation_rate": [
         1,
         40
