@@ -1,9 +1,9 @@
 {
   "description": "Daily network usage from the BigQuery public NEAR dataset (scripts/lib/bigquery.mjs, DAILY_USAGE_SQL): transactions, distinct signers, distinct contracts receiving FUNCTION_CALL actions, and function calls, per UTC day.",
   "dataset": "bigquery-public-data.crypto_near_mainnet_us",
-  "updated_at": "2026-12-07T17:29:18.567Z",
-  "latest_block_utc": "2026-12-07T16:59:59.000Z",
-  "last_day": "2026-12-06",
+  "updated_at": "2026-12-08T02:59:20.838Z",
+  "latest_block_utc": "2026-12-08T01:59:59.000Z",
+  "last_day": "2026-12-07",
   "days": {
     "2026-02-01": {
       "txns": 3410196,
@@ -1858,6 +1858,12 @@
       "active_accounts": 70004,
       "active_contracts": 1123,
       "function_calls": 1866441
+    },
+    "2026-12-07": {
+      "txns": 719528,
+      "active_accounts": 71368,
+      "active_contracts": 1213,
+      "function_calls": 1812448
     }
   }
 }
