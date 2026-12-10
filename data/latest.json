@@ -1,27 +1,22 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T04:10:05.173Z",
+  "generated_at": "2026-12-10T21:17:24.792Z",
   "last_successful_refresh": "2026-11-21T20:06:36.546Z",
   "partial_refresh": true,
   "failed_groups": {
-    "usage": "HTTP 410"
+    "nearblocks": "HTTP 521",
+    "usage": "HTTP 521"
   },
   "notes": {
     "incomplete_metrics": [
-      "intents_volume",
-      "intents_gross_fees",
-      "intents_net_revenue",
-      "intents_holders_revenue",
-      "net_revenue_capture_rate",
-      "buyback_allocation",
-      "avg_daily_volume",
-      "buyback_proxy_near",
-      "coverage_proxy",
+      "wallet_internal_transfers",
+      "wallet_net_excl_internal",
+      "coverage_wallet",
       "usage_new_accounts"
     ]
   },
   "health": {
-    "consecutive_partial_runs": 34,
+    "consecutive_partial_runs": 35,
     "rpc_fallback_calls_served": 0
   },
   "window": {
@@ -353,7 +348,7 @@
     },
     "epoch_checks": {
       "status": "flagged",
-      "epochs_checked": 1036,
+      "epochs_checked": 1039,
       "epochs_flagged": 1,
       "flagged": [
         {
@@ -376,10 +371,10 @@
       "method": "Within each epoch supply must not rise (only burns); boundaries must be one epoch apart; each mint should be ≤ and close to supply × max_inflation_rate × epoch duration ÷ 31,556,952 s (ratio < 0.95 or > 1.001 is flagged)."
     },
     "intents_volume": {
-      "value": 5275081085,
+      "value": 5280185802,
       "unit": "USD",
-      "period_start": "2026-11-09T00:00:00.000Z",
-      "period_end": "2026-12-09T00:00:00.000Z",
+      "period_start": "2026-11-10T00:00:00.000Z",
+      "period_end": "2026-12-10T00:00:00.000Z",
       "source": "DefiLlama (protocol slug near-intents): https://api.llama.fi/summary/dexs/near-intents",
       "method": "NEAR Intents swap volume as reported by DefiLlama. Sum of 30 daily values.",
       "status": "measured",
@@ -387,106 +382,85 @@
       "source_type": "third_party",
       "reported_by": "DefiLlama",
       "days_present": 30,
-      "prior_value": 3714703671,
-      "prior_period_start": "2026-10-10T00:00:00.000Z",
-      "prior_period_end": "2026-11-09T00:00:00.000Z",
-      "change_pct": 0.42005434408714104,
-      "stale": true,
-      "stale_since": "2026-12-09T19:22:11.795Z",
-      "stale_reason": "Unavailable this run: 1 of 30 days missing (2026-12-09)."
+      "prior_value": 3727751510,
+      "prior_period_start": "2026-10-11T00:00:00.000Z",
+      "prior_period_end": "2026-11-10T00:00:00.000Z",
+      "change_pct": 0.4164532662210631
     },
     "intents_gross_fees": {
-      "value": 11837399,
+      "value": 11999426,
       "unit": "USD",
-      "period_start": "2026-11-09T00:00:00.000Z",
-      "period_end": "2026-12-09T00:00:00.000Z",
+      "period_start": "2026-11-10T00:00:00.000Z",
+      "period_end": "2026-12-10T00:00:00.000Z",
       "source": "DefiLlama (protocol slug near-intents): https://api.llama.fi/summary/fees/near-intents?dataType=dailyFees",
       "method": "Gross fees. DefiLlama: \"Gross fees charged on NEAR Intents swaps - the protocol fee plus the affiliate (distribution) fee each frontend collects, summed across all integrators.\" Sum of 30 daily values.",
       "status": "measured",
       "reason": null,
       "source_type": "third_party",
       "reported_by": "DefiLlama",
-      "days_present": 30,
-      "stale": true,
-      "stale_since": "2026-12-09T19:22:11.795Z",
-      "stale_reason": "Unavailable this run: 1 of 30 days missing (2026-12-09)."
+      "days_present": 30
     },
     "intents_net_revenue": {
-      "value": 2142310,
+      "value": 2135926,
       "unit": "USD",
-      "period_start": "2026-11-09T00:00:00.000Z",
-      "period_end": "2026-12-09T00:00:00.000Z",
+      "period_start": "2026-11-10T00:00:00.000Z",
+      "period_end": "2026-12-10T00:00:00.000Z",
       "source": "DefiLlama (protocol slug near-intents): https://api.llama.fi/summary/fees/near-intents?dataType=dailyRevenue",
       "method": "Net revenue captured after distributions. DefiLlama: \"NEAR's net captured revenue, measured as NEAR/wNEAR swept into its revenue wallets (reconciles with revenue.near.org and the on-chain buyback). Split by destination wallet into front-end affiliate revenue and Other. Transfers between those wallets are excluded.\" Sum of 30 daily values.",
       "status": "measured",
       "reason": null,
       "source_type": "third_party",
       "reported_by": "DefiLlama",
-      "days_present": 30,
-      "stale": true,
-      "stale_since": "2026-12-09T19:22:11.795Z",
-      "stale_reason": "Unavailable this run: 1 of 30 days missing (2026-12-09)."
+      "days_present": 30
     },
     "intents_holders_revenue": {
-      "value": 2142310,
+      "value": 2135926,
       "unit": "USD",
-      "period_start": "2026-11-09T00:00:00.000Z",
-      "period_end": "2026-12-09T00:00:00.000Z",
+      "period_start": "2026-11-10T00:00:00.000Z",
+      "period_end": "2026-12-10T00:00:00.000Z",
       "source": "DefiLlama (protocol slug near-intents): https://api.llama.fi/summary/fees/near-intents?dataType=dailyHoldersRevenue",
       "method": "DefiLlama holders revenue, labelled as buyback money from 2026-02-23. DefiLlama: \"Since 2026-02-23, NEAR's captured Intents revenue is used to buy back $NEAR on the open market (not burned), returning value to holders.\" Sum of 30 daily values. A label, not confirmed purchases.",
       "status": "proxy",
       "reason": null,
       "source_type": "third_party",
       "reported_by": "DefiLlama",
-      "days_present": 30,
-      "stale": true,
-      "stale_since": "2026-12-09T19:22:11.795Z",
-      "stale_reason": "Unavailable this run: 1 of 30 days missing (2026-12-09)."
+      "days_present": 30
     },
     "net_revenue_capture_rate": {
-      "value": 4.06118875801129,
+      "value": 4.045172045254478,
       "unit": "basis points",
-      "period_start": "2026-11-09T00:00:00.000Z",
-      "period_end": "2026-12-09T00:00:00.000Z",
+      "period_start": "2026-11-10T00:00:00.000Z",
+      "period_end": "2026-12-10T00:00:00.000Z",
       "source": "Derived from intents_net_revenue and intents_volume",
       "method": "Net revenue ÷ swap volume over the period, in basis points (1 bp = 0.0001).",
       "status": "measured",
       "reason": null,
       "source_type": "derived",
-      "reported_by": "DefiLlama",
-      "stale": true,
-      "stale_since": "2026-12-09T19:22:11.795Z",
-      "stale_reason": "Unavailable this run: Needs both intents_net_revenue and intents_volume (one is unavailable or zero)."
+      "reported_by": "DefiLlama"
     },
     "buyback_allocation": {
       "value": 100,
       "unit": "percent",
-      "period_start": "2026-11-09T00:00:00.000Z",
-      "period_end": "2026-12-09T00:00:00.000Z",
+      "period_start": "2026-11-10T00:00:00.000Z",
+      "period_end": "2026-12-10T00:00:00.000Z",
       "source": "Derived from intents_holders_revenue and intents_net_revenue",
       "method": "DefiLlama holders revenue ÷ net revenue over the period. Based on a label, so a proxy for the share used to buy NEAR.",
       "status": "proxy",
       "reason": null,
       "source_type": "derived",
-      "reported_by": "DefiLlama",
-      "stale": true,
-      "stale_since": "2026-12-09T19:22:11.795Z",
-      "stale_reason": "Unavailable this run: Needs both intents_holders_revenue and intents_net_revenue (one is unavailable or zero)."
+      "reported_by": "DefiLlama"
     },
     "avg_daily_volume": {
-      "value": 175836036.16666666,
+      "value": 176006193.4,
       "unit": "USD/day",
-      "period_start": "2026-11-09T00:00:00.000Z",
-      "period_end": "2026-12-09T00:00:00.000Z",
+      "period_start": "2026-11-10T00:00:00.000Z",
+      "period_end": "2026-12-10T00:00:00.000Z",
       "source": "DefiLlama (protocol slug near-intents): https://api.llama.fi/summary/dexs/near-intents",
       "method": "Period swap volume ÷ 30.",
       "status": "measured",
       "reason": null,
       "source_type": "third_party",
-      "reported_by": "DefiLlama",
-      "stale": true,
-      "stale_since": "2026-12-09T19:22:11.795Z",
-      "stale_reason": "Unavailable this run: Volume unavailable."
+      "reported_by": "DefiLlama"
     },
     "price_avg": {
       "value": 3.133943398562267,
@@ -501,10 +475,10 @@
       "reported_by": "DefiLlama"
     },
     "price_current": {
-      "value": 2.7877,
+      "value": 2.64733113,
       "unit": "USD",
-      "period_start": "2026-12-10T04:05:25.000Z",
-      "period_end": "2026-12-10T04:05:25.000Z",
+      "period_start": "2026-12-10T21:17:09.000Z",
+      "period_end": "2026-12-10T21:17:09.000Z",
       "source": "DefiLlama coins API: https://coins.llama.fi/prices/current/coingecko:near",
       "method": "Latest price for coingecko:near.",
       "status": "measured",
@@ -513,19 +487,16 @@
       "reported_by": "DefiLlama"
     },
     "buyback_proxy_near": {
-      "value": 684924.7819517722,
+      "value": 686342.0047395797,
       "unit": "NEAR",
-      "period_start": "2026-11-09T00:00:00.000Z",
-      "period_end": "2026-12-09T00:00:00.000Z",
+      "period_start": "2026-11-10T00:00:00.000Z",
+      "period_end": "2026-12-10T00:00:00.000Z",
       "source": "DefiLlama (protocol slug near-intents) dailyHoldersRevenue ÷ daily NEAR price",
       "method": "Proxy: Σ over days of (DefiLlama holders revenue in USD ÷ NEAR price that day). DefiLlama labels this revenue as buyback money; it is not a confirmed purchase record.",
       "status": "proxy",
       "reason": null,
       "source_type": "derived",
-      "reported_by": "DefiLlama",
-      "stale": true,
-      "stale_since": "2026-12-09T19:22:11.795Z",
-      "stale_reason": "Unavailable this run: Missing days: 2026-12-09"
+      "reported_by": "DefiLlama"
     },
     "wallet_net_accumulation": {
       "value": 524245.53928402584,
@@ -554,7 +525,10 @@
       "status": "measured",
       "reason": null,
       "source_type": "onchain",
-      "transfers": 0
+      "transfers": 0,
+      "stale": true,
+      "stale_since": "2026-12-10T04:10:05.173Z",
+      "stale_reason": "nearblocks failed this run: HTTP 521"
     },
     "wallet_net_excl_internal": {
       "value": 524245.53928402584,
@@ -568,7 +542,10 @@
       "source_type": "onchain",
       "derived": true,
       "wallet": "buybacks.multisignature.near",
-      "wallet_label": "revenue wallet listed on revenue.near.org"
+      "wallet_label": "revenue wallet listed on revenue.near.org",
+      "stale": true,
+      "stale_since": "2026-12-10T04:10:05.173Z",
+      "stale_reason": "nearblocks failed this run: HTTP 521"
     },
     "verified_purchases": {
       "value": 13596.760586324644,
@@ -642,18 +619,15 @@
       }
     },
     "coverage_proxy": {
-      "value": 0.25474414294014885,
+      "value": 0.25503024124472595,
       "unit": "ratio",
-      "period_start": "2026-11-09T00:00:00.000Z",
-      "period_end": "2026-12-09T00:00:00.000Z",
+      "period_start": "2026-11-10T00:00:00.000Z",
+      "period_end": "2026-12-10T00:00:00.000Z",
       "source": "Derived from buyback_proxy_near and issuance",
       "method": "Proxy: revenue-based buyback estimate (NEAR) ÷ measured issuance (NEAR), same 30 UTC days.",
       "status": "proxy",
       "reason": null,
-      "source_type": "derived",
-      "stale": true,
-      "stale_since": "2026-12-09T19:22:11.795Z",
-      "stale_reason": "Unavailable this run: Needs both buyback_proxy_near and issuance (one is unavailable or zero)."
+      "source_type": "derived"
     },
     "coverage_wallet": {
       "value": 0.19479860686336117,
@@ -664,7 +638,10 @@
       "method": "Net accumulation of the revenue wallet listed on revenue.near.org, excluding transfers from NEAR's other listed revenue wallets, ÷ measured issuance, same 30 UTC days. Not verified purchases.",
       "status": "proxy",
       "reason": null,
-      "source_type": "derived"
+      "source_type": "derived",
+      "stale": true,
+      "stale_since": "2026-12-10T04:10:05.173Z",
+      "stale_reason": "nearblocks failed this run: HTTP 521"
     },
     "usage_active_accounts": {
       "value": 77954.73333333334,
@@ -717,7 +694,7 @@
       "change_pct": -0.17807122239949336,
       "stale": true,
       "stale_since": "2026-11-21T20:06:36.546Z",
-      "stale_reason": "usage failed this run: HTTP 410"
+      "stale_reason": "usage failed this run: HTTP 521"
     },
     "usage_active_contracts": {
       "value": 1238.2666666666667,
@@ -755,15 +732,9 @@
     }
   },
   "stale": {
-    "intents_volume": "2026-12-09T19:22:11.795Z",
-    "intents_gross_fees": "2026-12-09T19:22:11.795Z",
-    "intents_net_revenue": "2026-12-09T19:22:11.795Z",
-    "intents_holders_revenue": "2026-12-09T19:22:11.795Z",
-    "net_revenue_capture_rate": "2026-12-09T19:22:11.795Z",
-    "buyback_allocation": "2026-12-09T19:22:11.795Z",
-    "avg_daily_volume": "2026-12-09T19:22:11.795Z",
-    "buyback_proxy_near": "2026-12-09T19:22:11.795Z",
-    "coverage_proxy": "2026-12-09T19:22:11.795Z",
+    "wallet_internal_transfers": "2026-12-10T04:10:05.173Z",
+    "wallet_net_excl_internal": "2026-12-10T04:10:05.173Z",
+    "coverage_wallet": "2026-12-10T04:10:05.173Z",
     "usage_new_accounts": "2026-11-21T20:06:36.546Z"
   },
   "simulator": {
@@ -771,19 +742,18 @@
     "label": "Conditional scenario under the stated assumptions. Not a prediction and not a supply-neutrality threshold.",
     "defaults": {
       "daily_issuance_near": 89707.27045150289,
-      "price_usd": 2.7877,
-      "net_revenue_capture_bps": 4.06118875801129,
+      "price_usd": 2.64733113,
+      "net_revenue_capture_bps": 4.045172045254478,
       "buyback_allocation_pct": 100,
-      "observed_avg_daily_volume_usd": 175836036.16666666
+      "observed_avg_daily_volume_usd": 176006193.4
     },
     "default_result": {
       "finite": true,
-      "value": 615772801.361033,
+      "value": 587082198.2273754,
       "reason": null
     },
     "period_start": "2026-11-10T00:00:00.000Z",
-    "period_end": "2026-12-10T00:00:00.000Z",
-    "defaults_stale": true
+    "period_end": "2026-12-10T00:00:00.000Z"
   },
   "series_weekly": [
     {
@@ -1762,14 +1732,14 @@
       "issuance_near": 364633.49805185804,
       "supply_change_near": 360651.50735355355,
       "derived_burns_near": 3981.990698304484,
-      "buyback_proxy_near": null,
-      "buyback_proxy_status": "unavailable",
+      "buyback_proxy_near": 85506.94996119586,
+      "buyback_proxy_status": "proxy",
       "wallet_net_near": 61681.65688576806,
       "wallet_internal_near": 0,
       "wallet_net_excl_internal_near": 61681.65688576806,
       "wallet_balance_end_near": 2753684.883478908,
       "verified_purchases_near": 1239.608849062659,
-      "intents_volume_usd": null,
+      "intents_volume_usd": 712325102,
       "active_accounts_avg": 69940.25,
       "txns_avg": 753171,
       "active_contracts_avg": 1166,
@@ -1811,11 +1781,12 @@
     },
     "outbound_recent": [],
     "staking_pools": [],
+    "stale": true,
     "note": "Inbound transfers from intents.near are native_withdraw intents from many accounts inside NEAR Intents; they are consistent with NEAR bought there, but transfers alone do not show the swap. Receipt amounts are approximate (NearBlocks floats)."
   },
   "official_dashboard": {
     "source": "NEAR revenue dashboard (official): https://revenue.near.org/",
-    "fetched_at": "2026-12-10T04:09:54.476Z",
+    "fetched_at": "2026-12-10T21:17:18.367Z",
     "wallet_breakdown": [
       {
         "account": "buybacks.multisignature.near",
@@ -1839,15 +1810,15 @@
       "share_pct": 45.3
     },
     "onchain_now": {
-      "block_height": 228355068,
-      "block_time": "2026-12-10T04:09:44.260Z",
-      "total_near": 2754418.3634427683,
-      "native_near": 2754418.3634427683,
+      "block_height": 228460078,
+      "block_time": "2026-12-10T21:17:13.098Z",
+      "total_near": 2770743.255639769,
+      "native_near": 2770743.255639769,
       "wnear_near": 0,
       "intents_wnear_near": 0,
       "staked_near": 0
     },
-    "difference_near": 498776.1375893215,
+    "difference_near": 515101.02978632227,
     "note": "The dashboard attributes captured revenue to wallets; on-chain holdings can differ (other inflows, outflows, timing). Neither figure alone proves purchases."
   },
   "onchain_trace": {
