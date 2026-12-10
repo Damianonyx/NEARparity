@@ -1008,6 +1008,24 @@
         }
       }
     },
+    "2026-11-10T00:00:00.000Z": {
+      "block_height": 223838227,
+      "block_hash": "2Mep1Xze662XD9CyGUbApNHrrRngpBg2kQxet6txUpgz",
+      "block_time": "2026-11-09T23:59:59.689Z",
+      "total_supply": "1311293172418035422048368356769113",
+      "wallets": {
+        "buybacks.multisignature.near": {
+          "exists": true,
+          "pools": [],
+          "native_yocto": "2229439344194882091281972700843",
+          "wnear_yocto": "0",
+          "intents_wnear_yocto": "0",
+          "staked_yocto": "0",
+          "staked_by_pool": {},
+          "total_yocto": "2229439344194882091281972700843"
+        }
+      }
+    },
     "2026-11-14T00:00:00.000Z": {
       "block_height": 224435950,
       "block_hash": "7UUvSyjFMLXj5ifot25jYcnSNrNnWVP3cCW2ermb8w2S",
@@ -1472,8 +1490,26 @@
           "total_yocto": "2740053799891185186958140352260"
         }
       }
+    },
+    "2026-12-10T00:00:00.000Z": {
+      "block_height": 228329368,
+      "block_hash": "6vdk6PYDtCGwubYC5u8c1tWYsJcftJZdutj1WYoZgife",
+      "block_time": "2026-12-09T23:59:59.926Z",
+      "total_supply": "1313955608233102755943455667222473",
+      "wallets": {
+        "buybacks.multisignature.near": {
+          "exists": true,
+          "pools": [],
+          "native_yocto": "2753684883478907923527323922578",
+          "wnear_yocto": "0",
+          "intents_wnear_yocto": "0",
+          "staked_yocto": "0",
+          "staked_by_pool": {},
+          "total_yocto": "2753684883478907923527323922578"
+        }
+      }
     }
   },
   "description": "Last block before each UTC instant (end-exclusive periods), with total supply and wallet balances. yoctoNEAR strings.",
-  "updated_at": "2026-12-09T19:22:00.199Z"
+  "updated_at": "2026-12-10T04:09:49.983Z"
 }
