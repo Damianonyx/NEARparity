@@ -1,27 +1,23 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T21:17:24.792Z",
+  "generated_at": "2026-12-11T06:37:00.355Z",
   "last_successful_refresh": "2026-11-21T20:06:36.546Z",
   "partial_refresh": true,
   "failed_groups": {
-    "nearblocks": "HTTP 521",
-    "usage": "HTTP 521"
+    "usage": "HTTP 410"
   },
   "notes": {
     "incomplete_metrics": [
-      "wallet_internal_transfers",
-      "wallet_net_excl_internal",
-      "coverage_wallet",
       "usage_new_accounts"
     ]
   },
   "health": {
-    "consecutive_partial_runs": 35,
+    "consecutive_partial_runs": 36,
     "rpc_fallback_calls_served": 0
   },
   "window": {
-    "start": "2026-11-10T00:00:00.000Z",
-    "end": "2026-12-10T00:00:00.000Z",
+    "start": "2026-11-11T00:00:00.000Z",
+    "end": "2026-12-11T00:00:00.000Z",
     "days": 30,
     "note": "Default comparison: the 30 most recent complete UTC days; start inclusive, end exclusive."
   },
@@ -253,15 +249,15 @@
   },
   "metrics": {
     "issuance": {
-      "value": 2691218.1135450867,
+      "value": 2692600.992258763,
       "unit": "NEAR",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "NEAR mainnet archival RPC (https://archival-rpc.mainnet.fastnear.com): block headers",
       "method": "Σ over epoch boundaries whose first block falls in the period of [total_supply(first block) − total_supply(previous block) + Σ balance_burnt of chunks included in the first block].",
       "status": "measured",
       "reason": null,
-      "value_yocto": "2691218113545086539073410453521",
+      "value_yocto": "2692600992258762719340080520701",
       "source_type": "onchain",
       "epochs_counted": 104,
       "reference_cap": {
@@ -274,10 +270,10 @@
       ]
     },
     "daily_issuance": {
-      "value": 89707.27045150289,
+      "value": 89753.36640862543,
       "unit": "NEAR/day",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "NEAR mainnet archival RPC (https://archival-rpc.mainnet.fastnear.com): block headers",
       "method": "Measured period issuance ÷ 30 days.",
       "status": "measured",
@@ -285,10 +281,10 @@
       "source_type": "onchain"
     },
     "issuance_annualised_rate": {
-      "value": 0.0249701244569282,
+      "value": 0.024981499020175515,
       "unit": "fraction per year",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "NEAR mainnet archival RPC (https://archival-rpc.mainnet.fastnear.com): block headers",
       "method": "Measured period issuance ÷ total supply at period start × 365/30. An observed rate, not the protocol cap.",
       "status": "measured",
@@ -296,59 +292,59 @@
       "source_type": "onchain"
     },
     "supply_start": {
-      "value": 1311293172.4180355,
+      "value": 1311369614.4771266,
       "unit": "NEAR",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "NEAR mainnet archival RPC (https://archival-rpc.mainnet.fastnear.com): block headers",
-      "method": "total_supply of block 223838227 (last block before period start).",
+      "method": "total_supply of block 223988377 (last block before period start).",
       "status": "measured",
       "reason": null,
-      "value_yocto": "1311293172418035422048368356769113",
+      "value_yocto": "1311369614477126588041365505144239",
       "source_type": "onchain",
-      "block_height": 223838227
+      "block_height": 223988377
     },
     "supply_end": {
-      "value": 1313955608.2331028,
+      "value": 1314033626.319117,
       "unit": "NEAR",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "NEAR mainnet archival RPC (https://archival-rpc.mainnet.fastnear.com): block headers",
-      "method": "total_supply of block 228329368 (last block before period end).",
+      "method": "total_supply of block 228477120 (last block before period end).",
       "status": "measured",
       "reason": null,
-      "value_yocto": "1313955608233102755943455667222473",
+      "value_yocto": "1314033626319116967769713785664779",
       "source_type": "onchain",
-      "block_height": 228329368
+      "block_height": 228477120
     },
     "supply_change": {
-      "value": 2662435.815067334,
+      "value": 2664011.8419903796,
       "unit": "NEAR",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "NEAR mainnet archival RPC (https://archival-rpc.mainnet.fastnear.com): block headers",
       "method": "total_supply(end boundary block) − total_supply(start boundary block). Already net of burns; treasury purchases do not change it.",
       "status": "measured",
       "reason": null,
-      "value_yocto": "2662435815067333895087310453360",
+      "value_yocto": "2664011841990379728348280520540",
       "source_type": "onchain"
     },
     "derived_burns": {
-      "value": 28782.298477752644,
+      "value": 28589.15026838299,
       "unit": "NEAR",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "NEAR mainnet archival RPC (https://archival-rpc.mainnet.fastnear.com): block headers",
       "method": "Derived: measured issuance − measured supply change over the same period (protocol burns: gas and fees). Not added to supply change again; buybacks are not burns.",
       "status": "measured",
       "reason": null,
-      "value_yocto": "28782298477752643986100000161",
+      "value_yocto": "28589150268382990991800000161",
       "source_type": "onchain",
       "derived": true
     },
     "epoch_checks": {
       "status": "flagged",
-      "epochs_checked": 1039,
+      "epochs_checked": 1040,
       "epochs_flagged": 1,
       "flagged": [
         {
@@ -371,10 +367,10 @@
       "method": "Within each epoch supply must not rise (only burns); boundaries must be one epoch apart; each mint should be ≤ and close to supply × max_inflation_rate × epoch duration ÷ 31,556,952 s (ratio < 0.95 or > 1.001 is flagged)."
     },
     "intents_volume": {
-      "value": 5280185802,
+      "value": 5249387826,
       "unit": "USD",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "DefiLlama (protocol slug near-intents): https://api.llama.fi/summary/dexs/near-intents",
       "method": "NEAR Intents swap volume as reported by DefiLlama. Sum of 30 daily values.",
       "status": "measured",
@@ -382,16 +378,16 @@
       "source_type": "third_party",
       "reported_by": "DefiLlama",
       "days_present": 30,
-      "prior_value": 3727751510,
-      "prior_period_start": "2026-10-11T00:00:00.000Z",
-      "prior_period_end": "2026-11-10T00:00:00.000Z",
-      "change_pct": 0.4164532662210631
+      "prior_value": 3757732084,
+      "prior_period_start": "2026-10-12T00:00:00.000Z",
+      "prior_period_end": "2026-11-11T00:00:00.000Z",
+      "change_pct": 0.39695638450418064
     },
     "intents_gross_fees": {
-      "value": 11999426,
+      "value": 11717935,
       "unit": "USD",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "DefiLlama (protocol slug near-intents): https://api.llama.fi/summary/fees/near-intents?dataType=dailyFees",
       "method": "Gross fees. DefiLlama: \"Gross fees charged on NEAR Intents swaps - the protocol fee plus the affiliate (distribution) fee each frontend collects, summed across all integrators.\" Sum of 30 daily values.",
       "status": "measured",
@@ -401,10 +397,10 @@
       "days_present": 30
     },
     "intents_net_revenue": {
-      "value": 2135926,
+      "value": 2134111,
       "unit": "USD",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "DefiLlama (protocol slug near-intents): https://api.llama.fi/summary/fees/near-intents?dataType=dailyRevenue",
       "method": "Net revenue captured after distributions. DefiLlama: \"NEAR's net captured revenue, measured as NEAR/wNEAR swept into its revenue wallets (reconciles with revenue.near.org and the on-chain buyback). Split by destination wallet into front-end affiliate revenue and Other. Transfers between those wallets are excluded.\" Sum of 30 daily values.",
       "status": "measured",
@@ -414,10 +410,10 @@
       "days_present": 30
     },
     "intents_holders_revenue": {
-      "value": 2135926,
+      "value": 2134111,
       "unit": "USD",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "DefiLlama (protocol slug near-intents): https://api.llama.fi/summary/fees/near-intents?dataType=dailyHoldersRevenue",
       "method": "DefiLlama holders revenue, labelled as buyback money from 2026-02-23. DefiLlama: \"Since 2026-02-23, NEAR's captured Intents revenue is used to buy back $NEAR on the open market (not burned), returning value to holders.\" Sum of 30 daily values. A label, not confirmed purchases.",
       "status": "proxy",
@@ -427,10 +423,10 @@
       "days_present": 30
     },
     "net_revenue_capture_rate": {
-      "value": 4.045172045254478,
+      "value": 4.065447383083103,
       "unit": "basis points",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "Derived from intents_net_revenue and intents_volume",
       "method": "Net revenue ÷ swap volume over the period, in basis points (1 bp = 0.0001).",
       "status": "measured",
@@ -441,8 +437,8 @@
     "buyback_allocation": {
       "value": 100,
       "unit": "percent",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "Derived from intents_holders_revenue and intents_net_revenue",
       "method": "DefiLlama holders revenue ÷ net revenue over the period. Based on a label, so a proxy for the share used to buy NEAR.",
       "status": "proxy",
@@ -451,10 +447,10 @@
       "reported_by": "DefiLlama"
     },
     "avg_daily_volume": {
-      "value": 176006193.4,
+      "value": 174979594.2,
       "unit": "USD/day",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "DefiLlama (protocol slug near-intents): https://api.llama.fi/summary/dexs/near-intents",
       "method": "Period swap volume ÷ 30.",
       "status": "measured",
@@ -463,11 +459,11 @@
       "reported_by": "DefiLlama"
     },
     "price_avg": {
-      "value": 3.133943398562267,
+      "value": 3.1067821199167516,
       "unit": "USD",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
-      "source": "DefiLlama coins API (coingecko:near), daily: https://coins.llama.fi/chart/coingecko:near?start=1769904000&span=313&period=1d&searchWidth=600",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
+      "source": "DefiLlama coins API (coingecko:near), daily: https://coins.llama.fi/chart/coingecko:near?start=1769904000&span=314&period=1d&searchWidth=600",
       "method": "Mean of daily 00:00 UTC prices in the period.",
       "status": "measured",
       "reason": null,
@@ -475,10 +471,10 @@
       "reported_by": "DefiLlama"
     },
     "price_current": {
-      "value": 2.64733113,
+      "value": 2.5886681,
       "unit": "USD",
-      "period_start": "2026-12-10T21:17:09.000Z",
-      "period_end": "2026-12-10T21:17:09.000Z",
+      "period_start": "2026-12-11T06:36:46.000Z",
+      "period_end": "2026-12-11T06:36:46.000Z",
       "source": "DefiLlama coins API: https://coins.llama.fi/prices/current/coingecko:near",
       "method": "Latest price for coingecko:near.",
       "status": "measured",
@@ -487,10 +483,10 @@
       "reported_by": "DefiLlama"
     },
     "buyback_proxy_near": {
-      "value": 686342.0047395797,
+      "value": 690324.8011236131,
       "unit": "NEAR",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "DefiLlama (protocol slug near-intents) dailyHoldersRevenue ÷ daily NEAR price",
       "method": "Proxy: Σ over days of (DefiLlama holders revenue in USD ÷ NEAR price that day). DefiLlama labels this revenue as buyback money; it is not a confirmed purchase record.",
       "status": "proxy",
@@ -499,42 +495,39 @@
       "reported_by": "DefiLlama"
     },
     "wallet_net_accumulation": {
-      "value": 524245.53928402584,
+      "value": 530968.747457908,
       "unit": "NEAR",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "NEAR mainnet archival RPC (https://archival-rpc.mainnet.fastnear.com): block headers: view_account, wrap.near ft_balance_of, intents.near mt_balance_of (nep141:wrap.near) for buybacks.multisignature.near",
       "method": "Change in NEAR held (native liquid + locked, wNEAR, wNEAR inside intents.near, and NEAR delegated to staking pools) between the period boundary blocks. Net accumulation, not proof of purchases.",
       "status": "measured",
       "reason": null,
-      "value_yocto": "524245539284025832245351221735",
+      "value_yocto": "530968747457907957317752692004",
       "source_type": "onchain",
       "wallet": "buybacks.multisignature.near",
       "wallet_label": "revenue wallet listed on revenue.near.org",
-      "balance_start_near": 2229439.344194882,
-      "balance_end_near": 2753684.883478908,
+      "balance_start_near": 2240388.9445999055,
+      "balance_end_near": 2771357.6920578135,
       "staked_end_near": 0
     },
     "wallet_internal_transfers": {
       "value": 0,
       "unit": "NEAR",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "NearBlocks transfers between buybacks.multisignature.near and fefundsadmin.sputnik-dao.near, 1csfundsadmin.sputnik-dao.near",
       "method": "Inbound minus outbound transfers (native NEAR receipts and wNEAR FT events) between the buyback wallet and the other revenue wallets listed on revenue.near.org.",
       "status": "measured",
       "reason": null,
       "source_type": "onchain",
-      "transfers": 0,
-      "stale": true,
-      "stale_since": "2026-12-10T04:10:05.173Z",
-      "stale_reason": "nearblocks failed this run: HTTP 521"
+      "transfers": 0
     },
     "wallet_net_excl_internal": {
-      "value": 524245.53928402584,
+      "value": 530968.747457908,
       "unit": "NEAR",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "NEAR mainnet archival RPC (https://archival-rpc.mainnet.fastnear.com): block headers: view_account, wrap.near ft_balance_of, intents.near mt_balance_of (nep141:wrap.near) for buybacks.multisignature.near; NearBlocks transfers",
       "method": "Wallet net accumulation (archival RPC balances) minus net transfers from NEAR's other listed revenue wallets, so moves between NEAR's own wallets are not counted as new buyback NEAR. Still net accumulation, not proof of purchases.",
       "status": "measured",
@@ -542,70 +535,67 @@
       "source_type": "onchain",
       "derived": true,
       "wallet": "buybacks.multisignature.near",
-      "wallet_label": "revenue wallet listed on revenue.near.org",
-      "stale": true,
-      "stale_since": "2026-12-10T04:10:05.173Z",
-      "stale_reason": "nearblocks failed this run: HTTP 521"
+      "wallet_label": "revenue wallet listed on revenue.near.org"
     },
     "verified_purchases": {
-      "value": 13596.760586324644,
+      "value": 13190.671442125298,
       "unit": "NEAR",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "BigQuery public NEAR dataset (bigquery-public-data.crypto_near_mainnet_us): intents.near event logs, queried daily (data/bigquery-daily.json)",
-      "method": "Lower bound of NEAR bought: wNEAR gained in 202 token_diff swaps by the accounts that fund the buyback wallet (each counted from the first day it sent NEAR to the wallet), summed over the 30 days (0 NEAR sold). NEAR they received by transfer is not counted, because its payment is not visible in these events.",
+      "method": "Lower bound of NEAR bought: wNEAR gained in 197 token_diff swaps by the accounts that fund the buyback wallet (each counted from the first day it sent NEAR to the wallet), summed over the 30 days (0 NEAR sold). NEAR they received by transfer is not counted, because its payment is not visible in these events.",
       "status": "measured",
       "reason": null,
       "source_type": "onchain",
       "lower_bound": true,
       "daily": {
-        "updated_at": "2026-12-10T04:09:59.479Z",
-        "latest_block_utc": "2026-12-10T03:59:59.000Z",
-        "accounts_known": 1113
+        "updated_at": "2026-12-11T06:36:54.825Z",
+        "latest_block_utc": "2026-12-11T05:59:59.000Z",
+        "accounts_known": 1136
       },
-      "value_yocto": "13596760586324645600813344847",
-      "swaps": 202,
+      "value_yocto": "13190671442125298349298472947",
+      "swaps": 197,
       "sold_near": 0
     },
     "trace_withdrawn_to_wallet": {
-      "value": 517146.94317324157,
+      "value": 524401.1898201237,
       "unit": "NEAR",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "BigQuery public NEAR dataset (bigquery-public-data.crypto_near_mainnet_us): intents.near event logs, queried daily (data/bigquery-daily.json)",
-      "method": "Sum of 959 native_withdraw intents to the buyback wallet over the 30 days.",
+      "method": "Sum of 962 native_withdraw intents to the buyback wallet over the 30 days.",
       "status": "measured",
       "reason": null,
       "source_type": "onchain",
       "daily": {
-        "updated_at": "2026-12-10T04:09:59.479Z",
-        "latest_block_utc": "2026-12-10T03:59:59.000Z",
-        "accounts_known": 1113
+        "updated_at": "2026-12-11T06:36:54.825Z",
+        "latest_block_utc": "2026-12-11T05:59:59.000Z",
+        "accounts_known": 1136
       },
-      "value_yocto": "517146943173241587886367309135",
-      "withdrawals": 959
+      "value_yocto": "524401189820123712958768779404",
+      "withdrawals": 962
     },
     "trace_untraced_near": {
-      "value": 503550.1825869169,
+      "value": 511210.51837799844,
       "unit": "NEAR",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "BigQuery public NEAR dataset (bigquery-public-data.crypto_near_mainnet_us): intents.near event logs, queried daily (data/bigquery-daily.json)",
       "method": "NEAR delivered to the wallet that is not matched by a swap of the accounts that fund it: it reached them by transfer inside NEAR Intents (see the one-off trace in docs/bigquery-results.json for where it came from).",
       "status": "measured",
       "reason": null,
       "source_type": "onchain",
       "daily": {
-        "updated_at": "2026-12-10T04:09:59.479Z",
-        "latest_block_utc": "2026-12-10T03:59:59.000Z",
-        "accounts_known": 1113
+        "updated_at": "2026-12-11T06:36:54.825Z",
+        "latest_block_utc": "2026-12-11T05:59:59.000Z",
+        "accounts_known": 1136
       }
     },
     "coverage_verified": {
-      "value": 0.005052270017763038,
+      "value": 0.004898858568368847,
       "unit": "ratio",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "BigQuery public NEAR dataset (bigquery-public-data.crypto_near_mainnet_us): intents.near event logs, queried daily (data/bigquery-daily.json); issuance: NEAR archival RPC",
       "method": "Verified NEAR bought (lower bound, daily BigQuery trace) ÷ measured issuance over the same 30 UTC days.",
       "status": "measured",
@@ -613,16 +603,16 @@
       "source_type": "onchain",
       "lower_bound": true,
       "daily": {
-        "updated_at": "2026-12-10T04:09:59.479Z",
-        "latest_block_utc": "2026-12-10T03:59:59.000Z",
-        "accounts_known": 1113
+        "updated_at": "2026-12-11T06:36:54.825Z",
+        "latest_block_utc": "2026-12-11T05:59:59.000Z",
+        "accounts_known": 1136
       }
     },
     "coverage_proxy": {
-      "value": 0.25503024124472595,
+      "value": 0.2563784248421134,
       "unit": "ratio",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "Derived from buyback_proxy_near and issuance",
       "method": "Proxy: revenue-based buyback estimate (NEAR) ÷ measured issuance (NEAR), same 30 UTC days.",
       "status": "proxy",
@@ -630,51 +620,48 @@
       "source_type": "derived"
     },
     "coverage_wallet": {
-      "value": 0.19479860686336117,
+      "value": 0.19719548086940655,
       "unit": "ratio",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "Derived from wallet_net_excl_internal and issuance",
       "method": "Net accumulation of the revenue wallet listed on revenue.near.org, excluding transfers from NEAR's other listed revenue wallets, ÷ measured issuance, same 30 UTC days. Not verified purchases.",
       "status": "proxy",
       "reason": null,
-      "source_type": "derived",
-      "stale": true,
-      "stale_since": "2026-12-10T04:10:05.173Z",
-      "stale_reason": "nearblocks failed this run: HTTP 521"
+      "source_type": "derived"
     },
     "usage_active_accounts": {
-      "value": 77954.73333333334,
+      "value": 74331.8,
       "unit": "accounts/day",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "BigQuery public NEAR dataset (bigquery-public-data.crypto_near_mainnet_us), filtered on block_date: data/bigquery-usage.json",
       "method": "Daily active accounts. Mean of 30 daily values: distinct transaction signers per UTC day (transactions.signer_account_id). Compared with the previous 30 days. NearBlocks' own figure for the same days is kept as a cross-check (nearblocks_value).",
       "status": "measured",
       "reason": null,
       "source_type": "onchain",
       "reported_by": "BigQuery",
-      "prior_value": 58222.73333333333,
-      "prior_period_start": "2026-10-11T00:00:00.000Z",
-      "prior_period_end": "2026-11-10T00:00:00.000Z",
-      "change_pct": 0.338905421822633,
+      "prior_value": 62310.9,
+      "prior_period_start": "2026-10-12T00:00:00.000Z",
+      "prior_period_end": "2026-11-11T00:00:00.000Z",
+      "change_pct": 0.19291809298212675,
       "nearblocks_value": null
     },
     "usage_txns": {
-      "value": 757605.2,
+      "value": 746529.4,
       "unit": "transactions/day",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "BigQuery public NEAR dataset (bigquery-public-data.crypto_near_mainnet_us), filtered on block_date: data/bigquery-usage.json",
       "method": "Daily transactions. Mean of 30 daily values: transactions per UTC day (rows of transactions). Compared with the previous 30 days. NearBlocks' own figure for the same days is kept as a cross-check (nearblocks_value).",
       "status": "measured",
       "reason": null,
       "source_type": "onchain",
       "reported_by": "BigQuery",
-      "prior_value": 662519.5666666667,
-      "prior_period_start": "2026-10-11T00:00:00.000Z",
-      "prior_period_end": "2026-11-10T00:00:00.000Z",
-      "change_pct": 0.14352124543541778,
+      "prior_value": 657883.6,
+      "prior_period_start": "2026-10-12T00:00:00.000Z",
+      "prior_period_end": "2026-11-11T00:00:00.000Z",
+      "change_pct": 0.13474389694468755,
       "nearblocks_value": null
     },
     "usage_new_accounts": {
@@ -694,66 +681,63 @@
       "change_pct": -0.17807122239949336,
       "stale": true,
       "stale_since": "2026-11-21T20:06:36.546Z",
-      "stale_reason": "usage failed this run: HTTP 521"
+      "stale_reason": "usage failed this run: HTTP 410"
     },
     "usage_active_contracts": {
-      "value": 1238.2666666666667,
+      "value": 1224.4666666666667,
       "unit": "contracts/day",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "BigQuery public NEAR dataset (bigquery-public-data.crypto_near_mainnet_us), filtered on block_date: data/bigquery-usage.json",
       "method": "Daily active contracts. Mean of 30 daily values: distinct accounts receiving FUNCTION_CALL actions per UTC day (receipt_actions.receipt_receiver_account_id). Compared with the previous 30 days. NearBlocks' own figure for the same days is kept as a cross-check (nearblocks_value).",
       "status": "measured",
       "reason": null,
       "source_type": "onchain",
       "reported_by": "BigQuery",
-      "prior_value": 1402.3333333333333,
-      "prior_period_start": "2026-10-11T00:00:00.000Z",
-      "prior_period_end": "2026-11-10T00:00:00.000Z",
-      "change_pct": -0.11699548371761347,
+      "prior_value": 1400.4666666666667,
+      "prior_period_start": "2026-10-12T00:00:00.000Z",
+      "prior_period_end": "2026-11-11T00:00:00.000Z",
+      "change_pct": -0.1256723949159804,
       "nearblocks_value": null
     },
     "usage_function_calls": {
-      "value": 1810226.9333333333,
+      "value": 1807454.9666666666,
       "unit": "calls/day",
-      "period_start": "2026-11-10T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
+      "period_start": "2026-11-11T00:00:00.000Z",
+      "period_end": "2026-12-11T00:00:00.000Z",
       "source": "BigQuery public NEAR dataset (bigquery-public-data.crypto_near_mainnet_us), filtered on block_date: data/bigquery-usage.json",
       "method": "Daily contract calls. Mean of 30 daily values: FUNCTION_CALL receipt actions per UTC day (receipt_actions). Compared with the previous 30 days. NearBlocks' own figure for the same days is kept as a cross-check (nearblocks_value).",
       "status": "measured",
       "reason": null,
       "source_type": "onchain",
       "reported_by": "BigQuery",
-      "prior_value": 2174056.933333333,
-      "prior_period_start": "2026-10-11T00:00:00.000Z",
-      "prior_period_end": "2026-11-10T00:00:00.000Z",
-      "change_pct": -0.16735072316720062,
+      "prior_value": 1805534.1333333333,
+      "prior_period_start": "2026-10-12T00:00:00.000Z",
+      "prior_period_end": "2026-11-11T00:00:00.000Z",
+      "change_pct": 0.001063858776121313,
       "nearblocks_value": null
     }
   },
   "stale": {
-    "wallet_internal_transfers": "2026-12-10T04:10:05.173Z",
-    "wallet_net_excl_internal": "2026-12-10T04:10:05.173Z",
-    "coverage_wallet": "2026-12-10T04:10:05.173Z",
     "usage_new_accounts": "2026-11-21T20:06:36.546Z"
   },
   "simulator": {
     "formula": "Required daily volume (USD) = daily issuance (NEAR) × NEAR price (USD) ÷ (net revenue capture rate × buyback allocation)",
     "label": "Conditional scenario under the stated assumptions. Not a prediction and not a supply-neutrality threshold.",
     "defaults": {
-      "daily_issuance_near": 89707.27045150289,
-      "price_usd": 2.64733113,
-      "net_revenue_capture_bps": 4.045172045254478,
+      "daily_issuance_near": 89753.36640862543,
+      "price_usd": 2.5886681,
+      "net_revenue_capture_bps": 4.065447383083103,
       "buyback_allocation_pct": 100,
-      "observed_avg_daily_volume_usd": 176006193.4
+      "observed_avg_daily_volume_usd": 174979594.2
     },
     "default_result": {
       "finite": true,
-      "value": 587082198.2273754,
+      "value": 571503341.6898385,
       "reason": null
     },
-    "period_start": "2026-11-10T00:00:00.000Z",
-    "period_end": "2026-12-10T00:00:00.000Z"
+    "period_start": "2026-11-11T00:00:00.000Z",
+    "period_end": "2026-12-11T00:00:00.000Z"
   },
   "series_weekly": [
     {
@@ -1726,41 +1710,41 @@
     },
     {
       "period_start": "2026-12-06T00:00:00.000Z",
-      "period_end": "2026-12-10T00:00:00.000Z",
-      "days": 4,
+      "period_end": "2026-12-11T00:00:00.000Z",
+      "days": 5,
       "partial": true,
-      "issuance_near": 364633.49805185804,
-      "supply_change_near": 360651.50735355355,
-      "derived_burns_near": 3981.990698304484,
-      "buyback_proxy_near": 85506.94996119586,
+      "issuance_near": 443465.2577932609,
+      "supply_change_near": 438669.59336776537,
+      "derived_burns_near": 4795.664425495549,
+      "buyback_proxy_near": 105447.99631504025,
       "buyback_proxy_status": "proxy",
-      "wallet_net_near": 61681.65688576806,
+      "wallet_net_near": 79354.46546467353,
       "wallet_internal_near": 0,
-      "wallet_net_excl_internal_near": 61681.65688576806,
-      "wallet_balance_end_near": 2753684.883478908,
+      "wallet_net_excl_internal_near": 79354.46546467353,
+      "wallet_balance_end_near": 2771357.6920578135,
       "verified_purchases_near": 1239.608849062659,
-      "intents_volume_usd": 712325102,
-      "active_accounts_avg": 69940.25,
-      "txns_avg": 753171,
-      "active_contracts_avg": 1166,
+      "intents_volume_usd": 834282030,
+      "active_accounts_avg": 69716.6,
+      "txns_avg": 730183,
+      "active_contracts_avg": 1143.6,
       "usage_source": "BigQuery",
-      "price_avg_usd": 2.8918325503407667
+      "price_avg_usd": 2.8753021546468265
     }
   ],
   "wallet_transfers": {
-    "period_start": "2026-11-10T00:00:00.000Z",
-    "period_end": "2026-12-10T00:00:00.000Z",
+    "period_start": "2026-11-11T00:00:00.000Z",
+    "period_end": "2026-12-11T00:00:00.000Z",
     "source": "https://api.nearblocks.io/v1/account/buybacks.multisignature.near/txns?per_page=100",
     "complete_history": true,
-    "receipts_cached": 4269,
+    "receipts_cached": 4298,
     "ft_events_cached": 2,
     "first_receipt_time": "2026-03-18T12:42:28.722Z",
-    "inbound_count": 317,
+    "inbound_count": 292,
     "outbound_count": 0,
     "inbound_by_counterparty": {
       "intents.near": {
-        "count": 313,
-        "deposit_near_approx": 148356.51542278353
+        "count": 289,
+        "deposit_near_approx": 137937.95349076015
       },
       "clingy.near": {
         "count": 1,
@@ -1770,10 +1754,6 @@
         "count": 1,
         "deposit_near_approx": 1499.3663137842443
       },
-      "52435fe912307fb3a088b8b8f3882781762fc1f0a404e8579c7fb1a964362c8d": {
-        "count": 1,
-        "deposit_near_approx": 531.038473
-      },
       "ccb91e1db61e8d7e1d4ae3e043001140132959a86ee35a548b6563a46284a6ea": {
         "count": 1,
         "deposit_near_approx": 453.191324
@@ -1781,44 +1761,43 @@
     },
     "outbound_recent": [],
     "staking_pools": [],
-    "stale": true,
     "note": "Inbound transfers from intents.near are native_withdraw intents from many accounts inside NEAR Intents; they are consistent with NEAR bought there, but transfers alone do not show the swap. Receipt amounts are approximate (NearBlocks floats)."
   },
   "official_dashboard": {
     "source": "NEAR revenue dashboard (official): https://revenue.near.org/",
-    "fetched_at": "2026-12-10T21:17:18.367Z",
+    "fetched_at": "2026-12-11T06:36:51.372Z",
     "wallet_breakdown": [
       {
         "account": "buybacks.multisignature.near",
-        "near_amount": 2255642.225853447,
-        "share_pct": 45.3
+        "near_amount": 2273315.0344323525,
+        "share_pct": 45.5
       },
       {
         "account": "fefundsadmin.sputnik-dao.near",
-        "near_amount": 2165320.191798792,
-        "share_pct": 43.5
+        "near_amount": 2168989.224100018,
+        "share_pct": 43.4
       },
       {
         "account": "1csfundsadmin.sputnik-dao.near",
         "near_amount": 555348.272928576,
-        "share_pct": 11.2
+        "share_pct": 11.1
       }
     ],
     "wallet_row": {
       "account": "buybacks.multisignature.near",
-      "near_amount": 2255642.225853447,
-      "share_pct": 45.3
+      "near_amount": 2273315.0344323525,
+      "share_pct": 45.5
     },
     "onchain_now": {
-      "block_height": 228460078,
-      "block_time": "2026-12-10T21:17:13.098Z",
-      "total_near": 2770743.255639769,
-      "native_near": 2770743.255639769,
+      "block_height": 228518572,
+      "block_time": "2026-12-11T06:36:41.281Z",
+      "total_near": 2773166.106480928,
+      "native_near": 2773166.106480928,
       "wnear_near": 0,
       "intents_wnear_near": 0,
       "staked_near": 0
     },
-    "difference_near": 515101.02978632227,
+    "difference_near": 499851.0720485756,
     "note": "The dashboard attributes captured revenue to wallets; on-chain holdings can differ (other inflows, outflows, timing). Neither figure alone proves purchases."
   },
   "onchain_trace": {
@@ -1869,8 +1848,8 @@
   "queries": {
     "issuance": [
       {
-        "label": "First epoch boundary in the window: its first block (223876337) and the block before it (223876336)",
-        "code": "curl -s https://archival-rpc.mainnet.fastnear.com -H 'content-type: application/json' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"block\",\"params\":{\"block_id\":223876337}}'\ncurl -s https://archival-rpc.mainnet.fastnear.com -H 'content-type: application/json' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"block\",\"params\":{\"block_id\":223876336}}'"
+        "label": "First epoch boundary in the window: its first block (224005937) and the block before it (224005936)",
+        "code": "curl -s https://archival-rpc.mainnet.fastnear.com -H 'content-type: application/json' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"block\",\"params\":{\"block_id\":224005937}}'\ncurl -s https://archival-rpc.mainnet.fastnear.com -H 'content-type: application/json' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"block\",\"params\":{\"block_id\":224005936}}'"
       },
       {
         "label": "Per boundary, then summed over every boundary whose first block falls in the window (all listed in data/epochs.json)",
@@ -1883,8 +1862,8 @@
     ],
     "supply": [
       {
-        "label": "Total supply at the last block before the window start (223838227) and end (228329368)",
-        "code": "curl -s https://archival-rpc.mainnet.fastnear.com -H 'content-type: application/json' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"block\",\"params\":{\"block_id\":223838227}}'\ncurl -s https://archival-rpc.mainnet.fastnear.com -H 'content-type: application/json' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"block\",\"params\":{\"block_id\":228329368}}'"
+        "label": "Total supply at the last block before the window start (223988377) and end (228477120)",
+        "code": "curl -s https://archival-rpc.mainnet.fastnear.com -H 'content-type: application/json' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"block\",\"params\":{\"block_id\":223988377}}'\ncurl -s https://archival-rpc.mainnet.fastnear.com -H 'content-type: application/json' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"block\",\"params\":{\"block_id\":228477120}}'"
       },
       {
         "label": "Supply change and derived burns",
@@ -1898,17 +1877,17 @@
       },
       {
         "label": "For each series: sum the 30 daily values in the window (all 30 required)",
-        "code": "Σ totalDataChart[i][1] for days 2026-11-10 … 2026-12-09\ncapture_bps = net_revenue ÷ volume × 10,000"
+        "code": "Σ totalDataChart[i][1] for days 2026-11-11 … 2026-12-10\ncapture_bps = net_revenue ÷ volume × 10,000"
       }
     ],
     "coverage": [
       {
         "label": "Buyback proxy: labelled buyback revenue (USD) ÷ that day’s NEAR price",
-        "code": "curl -s 'https://api.llama.fi/summary/fees/near-intents?dataType=dailyHoldersRevenue'\ncurl -s 'https://coins.llama.fi/chart/coingecko:near?start=1769904000&span=313&period=1d&searchWidth=600'\nproxy_near = Σ_day holders_usd(day) ÷ price(day, 00:00 UTC)\ncoverage = proxy_near ÷ issuance"
+        "code": "curl -s 'https://api.llama.fi/summary/fees/near-intents?dataType=dailyHoldersRevenue'\ncurl -s 'https://coins.llama.fi/chart/coingecko:near?start=1769904000&span=314&period=1d&searchWidth=600'\nproxy_near = Σ_day holders_usd(day) ÷ price(day, 00:00 UTC)\ncoverage = proxy_near ÷ issuance"
       },
       {
-        "label": "Buyback wallet holdings at the window’s boundary blocks (223838227, 228329368); repeat for both",
-        "code": "curl -s https://archival-rpc.mainnet.fastnear.com -H 'content-type: application/json' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"query\",\"params\":{\"request_type\":\"view_account\",\"account_id\":\"buybacks.multisignature.near\",\"block_id\":228329368}}'\ncurl -s https://archival-rpc.mainnet.fastnear.com -H 'content-type: application/json' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"query\",\"params\":{\"request_type\":\"call_function\",\"account_id\":\"wrap.near\",\"method_name\":\"ft_balance_of\",\"args_base64\":\"eyJhY2NvdW50X2lkIjoiYnV5YmFja3MubXVsdGlzaWduYXR1cmUubmVhciJ9\",\"block_id\":228329368}}'\ncurl -s https://archival-rpc.mainnet.fastnear.com -H 'content-type: application/json' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"query\",\"params\":{\"request_type\":\"call_function\",\"account_id\":\"intents.near\",\"method_name\":\"mt_balance_of\",\"args_base64\":\"eyJhY2NvdW50X2lkIjoiYnV5YmFja3MubXVsdGlzaWduYXR1cmUubmVhciIsInRva2VuX2lkIjoibmVwMTQxOndyYXAubmVhciJ9\",\"block_id\":228329368}}'\n# net = Δ(native + locked + wNEAR + wNEAR in intents + staked) − transfers from NEAR's other revenue wallets (NearBlocks)"
+        "label": "Buyback wallet holdings at the window’s boundary blocks (223988377, 228477120); repeat for both",
+        "code": "curl -s https://archival-rpc.mainnet.fastnear.com -H 'content-type: application/json' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"query\",\"params\":{\"request_type\":\"view_account\",\"account_id\":\"buybacks.multisignature.near\",\"block_id\":228477120}}'\ncurl -s https://archival-rpc.mainnet.fastnear.com -H 'content-type: application/json' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"query\",\"params\":{\"request_type\":\"call_function\",\"account_id\":\"wrap.near\",\"method_name\":\"ft_balance_of\",\"args_base64\":\"eyJhY2NvdW50X2lkIjoiYnV5YmFja3MubXVsdGlzaWduYXR1cmUubmVhciJ9\",\"block_id\":228477120}}'\ncurl -s https://archival-rpc.mainnet.fastnear.com -H 'content-type: application/json' \\\n  -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"query\",\"params\":{\"request_type\":\"call_function\",\"account_id\":\"intents.near\",\"method_name\":\"mt_balance_of\",\"args_base64\":\"eyJhY2NvdW50X2lkIjoiYnV5YmFja3MubXVsdGlzaWduYXR1cmUubmVhciIsInRva2VuX2lkIjoibmVwMTQxOndyYXAubmVhciJ9\",\"block_id\":228477120}}'\n# net = Δ(native + locked + wNEAR + wNEAR in intents + staked) − transfers from NEAR's other revenue wallets (NearBlocks)"
       }
     ],
     "trace": [
@@ -1981,7 +1960,7 @@
     },
     {
       "name": "DefiLlama coins API (coingecko:near), daily",
-      "url": "https://coins.llama.fi/chart/coingecko:near?start=1769904000&span=313&period=1d&searchWidth=600",
+      "url": "https://coins.llama.fi/chart/coingecko:near?start=1769904000&span=314&period=1d&searchWidth=600",
       "used_for": "Daily NEAR/USD price (CoinGecko market_chart is the documented fallback)"
     },
     {
