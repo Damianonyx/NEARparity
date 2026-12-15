@@ -1634,8 +1634,26 @@
           "total_yocto": "2815306298627461993684627651311"
         }
       }
+    },
+    "2026-12-15T00:00:00.000Z": {
+      "block_height": 229066889,
+      "block_hash": "B6XkgAna2ZsWcVQZs6URCqiShAFajGMygBDDzBKxdG9o",
+      "block_time": "2026-12-14T23:59:59.616Z",
+      "total_supply": "1314397024133989417108596611947022",
+      "wallets": {
+        "buybacks.multisignature.near": {
+          "exists": true,
+          "pools": [],
+          "native_yocto": "2841714912595306343286796758516",
+          "wnear_yocto": "0",
+          "intents_wnear_yocto": "0",
+          "staked_yocto": "0",
+          "staked_by_pool": {},
+          "total_yocto": "2841714912595306343286796758516"
+        }
+      }
     }
   },
   "description": "Last block before each UTC instant (end-exclusive periods), with total supply and wallet balances. yoctoNEAR strings.",
-  "updated_at": "2026-12-14T23:17:44.369Z"
+  "updated_at": "2026-12-15T10:49:39.054Z"
 }
