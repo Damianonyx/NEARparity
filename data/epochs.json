@@ -2,7 +2,7 @@
   "description": "Per-epoch mint measured at each epoch boundary: supply(first block) − supply(previous block) + burns in the first block. yoctoNEAR strings.",
   "source": "https://archival-rpc.mainnet.fastnear.com",
   "backfill_from": "2026-02-01T00:00:00.000Z",
-  "updated_at": "2026-12-16T21:44:40.559Z",
+  "updated_at": "2026-12-17T11:53:25.456Z",
   "records": [
     {
       "epoch_id": "ADLaJWxTLzoxLgv9j7Bd1ZS96FHTqJbCn3mYTxzaEAkA",
@@ -20343,6 +20343,46 @@
       "total_supply_start": "1314551367391448678615772134469509",
       "boundary_block_burnt": "2484165190840200000000",
       "mint_yocto": "26628603224233229216536706493",
+      "max_inflation_rate": [
+        1,
+        40
+      ],
+      "protocol_version": 89,
+      "max_inflation_rate_sampled": true
+    },
+    {
+      "epoch_id": "AoyXwGDFovmZQXJZJnDGhVqGGkLfTtMLtdsgQ3Zh73kd",
+      "start_height": 229362737,
+      "start_hash": "22sXeGLWPw8ZfEdjwrrS3yzQpJg9t8KsoGmVyvNrmksF",
+      "start_time": "2026-12-16T23:33:05.265Z",
+      "start_timestamp_ns": "1797463985265968729",
+      "prev_height": 229362736,
+      "prev_hash": "2fnhJrMKzwDgz1CXjYzEb2WnvDn7zkLMGbiy3CxcL78n",
+      "prev_time": "2026-12-16T23:33:04.774Z",
+      "prev_next_epoch_id": "AoyXwGDFovmZQXJZJnDGhVqGGkLfTtMLtdsgQ3Zh73kd",
+      "total_supply_prev": "1314551076673228992414571734469510",
+      "total_supply_start": "1314576731258925456719000979916718",
+      "boundary_block_burnt": "3281107299563400000000",
+      "mint_yocto": "25654588977571603992645447208",
+      "max_inflation_rate": [
+        1,
+        40
+      ]
+    },
+    {
+      "epoch_id": "2fnhJrMKzwDgz1CXjYzEb2WnvDn7zkLMGbiy3CxcL78n",
+      "start_height": 229405937,
+      "start_hash": "2euKVdBkrTvsnMFhsgXuxp91KMCbP4MNAFNRqDcSso61",
+      "start_time": "2026-12-17T06:30:32.235Z",
+      "start_timestamp_ns": "1797489032235621266",
+      "prev_height": 229405936,
+      "prev_hash": "DQNsJ5LmxGLViRA4BoqdAY1M3bMKSAAEBFXe9Wha9cxT",
+      "prev_time": "2026-12-17T06:30:30.942Z",
+      "prev_next_epoch_id": "2fnhJrMKzwDgz1CXjYzEb2WnvDn7zkLMGbiy3CxcL78n",
+      "total_supply_prev": "1314576564257617571371667979916718",
+      "total_supply_start": "1314602553607372097298553161238199",
+      "boundary_block_burnt": "1538268941308800000000",
+      "mint_yocto": "25989351292794868193981321481",
       "max_inflation_rate": [
         1,
         40
