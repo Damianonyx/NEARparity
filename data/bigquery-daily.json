@@ -1410,7 +1410,27 @@
     "ef07bcdb41e9aab3ed24519b3f47da692f868ac3aba1f3b428e772e9a8fc66b9": "2026-12-18",
     "dcbf5e9bb6742b88ffbdaacd1ce5d1f9b6432edc2931566ca55db1b2f952ba41": "2026-12-18",
     "8f256a1a8662ac213972bcb4b40ca2b32ed00f99904f913a42d5b3fa25e7df06": "2026-12-18",
-    "96af8dc3226ec9debb1a4c10db40cd1a859c8c1157c05471897ff88f4a13ec15": "2026-12-18"
+    "96af8dc3226ec9debb1a4c10db40cd1a859c8c1157c05471897ff88f4a13ec15": "2026-12-18",
+    "da763d0bf730148a0db7d50d923d54c09fc17fa4c3a3025303f9f45601373718": "2026-12-19",
+    "159e5c20cb4736b750d26f068b0b84aa389e09a1df19ac0844bf55cb59ab227e": "2026-12-19",
+    "8944e655f2437637d75a6fa97853324f367bae2a836bc3bb7f1eb303391dcb25": "2026-12-19",
+    "c4c723e9d5ded767fd999af7d79773b2a199a9098cd91502047cc15b5dab5c66": "2026-12-19",
+    "db933ffeb5c3feaca5fa81ee7b0a2dbff38ec1be06867efd005ef15caa55915d": "2026-12-19",
+    "ea3a04dd75ce0d8a36655b7200104a21596afac187bc6e824e2c81401980ef97": "2026-12-19",
+    "7b0c1886d48d28ae839651d43503a11435ba3c36ce6bf1b1f6db18b83c7a90ee": "2026-12-19",
+    "a484de04f3ddb4848ecc3a585552b51e79e1d25ac69b8338077fbe0567d40847": "2026-12-19",
+    "6a730731cd9304fa1dcd3c4514ba9e73f332e10620a4513fb5c0c38072b1d01f": "2026-12-19",
+    "1da218a93b56f04d49ca718c45e394dd2c0d65c3907d97dcefb2b4b0be066775": "2026-12-19",
+    "acd75078ef4e6d630123472f318332688b4a7e3876710fe4a3285b73f41dc93a": "2026-12-19",
+    "2f799fca4c769cc2ebdb4dab2caaceb91af22ee04b48878934fb775125546a87": "2026-12-19",
+    "03f290774511fc8c0251c89a40a49ff291b073f56ea6d82980b44eae6f7cd8df": "2026-12-19",
+    "1bee602a2716d56fa058d3746fab4bfcdbac0ca35f960fac8b83b24baab35f1c": "2026-12-19",
+    "1d581584211e3725e0c57fc24f0d140de507b95ef8a1450a72010dd2a69e8f9b": "2026-12-19",
+    "3ffcda793e0c6f69c2b4f7a6798c4a9792a3da8e95f13da5c52b2a93e5e9f26a": "2026-12-19",
+    "736be6d2138b7f485cd42ef3b86721366f8cbf63881953b36e72e937d3261059": "2026-12-19",
+    "9831a98d8a28bf41454ea3ed456ac8fe162dcd9b47ce16be005436bfe075d9be": "2026-12-19",
+    "8278f51355e17dd37b972f2788c53e65492c4a6dd7227cbebb6d02a0135cbac6": "2026-12-19",
+    "b154b82b1c973cf7848640be82d319f7b832c9a9f47126c2c383eb159f7cb8df": "2026-12-19"
   },
   "days": {
     "2026-10-15": {
@@ -1867,11 +1887,18 @@
       "swaps": 0,
       "bought_yocto": "0",
       "sold_yocto": "0"
+    },
+    "2026-12-19": {
+      "withdrawals": 20,
+      "withdrawn_yocto": "9515695622238074510109153268",
+      "swaps": 0,
+      "bought_yocto": "0",
+      "sold_yocto": "0"
     }
   },
-  "last_day": "2026-12-18",
+  "last_day": "2026-12-19",
   "description": "Daily on-chain buyback trace from the BigQuery public NEAR dataset (scripts/lib/bigquery.mjs, DAILY_TRACE_SQL). Amounts are yoctoNEAR integer strings.",
   "dataset": "bigquery-public-data.crypto_near_mainnet_us",
-  "updated_at": "2026-12-19T10:58:22.447Z",
-  "latest_block_utc": "2026-12-19T09:59:59.000Z"
+  "updated_at": "2026-12-20T11:05:44.318Z",
+  "latest_block_utc": "2026-12-20T10:59:59.000Z"
 }
