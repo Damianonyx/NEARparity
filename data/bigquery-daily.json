@@ -1430,7 +1430,21 @@
     "736be6d2138b7f485cd42ef3b86721366f8cbf63881953b36e72e937d3261059": "2026-12-19",
     "9831a98d8a28bf41454ea3ed456ac8fe162dcd9b47ce16be005436bfe075d9be": "2026-12-19",
     "8278f51355e17dd37b972f2788c53e65492c4a6dd7227cbebb6d02a0135cbac6": "2026-12-19",
-    "b154b82b1c973cf7848640be82d319f7b832c9a9f47126c2c383eb159f7cb8df": "2026-12-19"
+    "b154b82b1c973cf7848640be82d319f7b832c9a9f47126c2c383eb159f7cb8df": "2026-12-19",
+    "ce235cf7143523bcf56261cfd3b21659f72ca0f7ce3128590fdc1d3ef718d354": "2026-12-20",
+    "bbabb510f702d669ece5f7c12d5c3642aa53109dd74450f19f3b59547ff744c0": "2026-12-20",
+    "3603948b69bd1e2ab8101b15058fcad52930b3923aef8e6cd61eb0b0f7db49c2": "2026-12-20",
+    "3a9d375c4498d5653975a35e6d4aba0d8cdfad86dc6c93674421fb502bf87030": "2026-12-20",
+    "5c017e08d5dacc54f4073afed528af90d53c3ca3cb29f5a117bca550bb80fce8": "2026-12-20",
+    "dd1ca0b063248eaf0d7c728b20344ac3853ee958964dda72e45eecfd08935b0d": "2026-12-20",
+    "dcb444c86866c3bca67012d2ad13b76db66c64bca2c6dbeca7f86d1b87c73930": "2026-12-20",
+    "28011aa28fcef35459749f793abc1210a91313db5eea8183a8617387c22b4380": "2026-12-20",
+    "8baa60e8d615efa375bd5a6d8ca65f005b57af9bfa34424ae2be6e9839acd4da": "2026-12-20",
+    "6433a05b42f7623e893c409236529818bc71b9510f1fa0c1195ac290ef630be8": "2026-12-20",
+    "d3c35a72dd675554a77ceec345f0d09e7c86af7b4d3eb1e8f210ea09aad8aedf": "2026-12-20",
+    "6f2be17dc3b66de2929f532c097dfda41237a257e038875e4b5b8c895546f91f": "2026-12-20",
+    "3c6a9d3cce656376824f0336abf541efbb81289fa1ddc69664413078d0a441ed": "2026-12-20",
+    "bb897e41d9f7b218ab7822b3428f2b67a90a85538ceb6f0737fb38956d457309": "2026-12-20"
   },
   "days": {
     "2026-10-15": {
@@ -1894,11 +1908,18 @@
       "swaps": 0,
       "bought_yocto": "0",
       "sold_yocto": "0"
+    },
+    "2026-12-20": {
+      "withdrawals": 14,
+      "withdrawn_yocto": "7378931592515923171864772835",
+      "swaps": 0,
+      "bought_yocto": "0",
+      "sold_yocto": "0"
     }
   },
-  "last_day": "2026-12-19",
+  "last_day": "2026-12-20",
   "description": "Daily on-chain buyback trace from the BigQuery public NEAR dataset (scripts/lib/bigquery.mjs, DAILY_TRACE_SQL). Amounts are yoctoNEAR integer strings.",
   "dataset": "bigquery-public-data.crypto_near_mainnet_us",
-  "updated_at": "2026-12-20T11:05:44.318Z",
-  "latest_block_utc": "2026-12-20T10:59:59.000Z"
+  "updated_at": "2026-12-21T13:28:43.952Z",
+  "latest_block_utc": "2026-12-21T12:59:59.000Z"
 }
