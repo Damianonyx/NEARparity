@@ -4,6 +4,240 @@
   "resume_cursor": null,
   "txns": [
     {
+      "receipt_id": "CK9vhZ5XPvkoKGGKgLGB4mDZFP5o7YCK6SyxuTU2Z7ns",
+      "tx_hash": "GMHpqfqhxxciQ9nQFrek4ebsJ6GHmdbHorTxT3b9Mkah",
+      "time": "2026-12-26T10:37:47.865Z",
+      "block_height": 230766683,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "GNBLhBtCzKtckDBrJiPaassN3nmhuV6LcjgaRBAFCzQB",
+      "tx_hash": "3did668n1ZeGD5Ttnc8F3vtQUCfLns5gLtbiqLmnfBQq",
+      "time": "2026-12-26T09:25:50.655Z",
+      "block_height": 230759190,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "4jxzQx44i9nR9pF6AZ2y2FZ5yv1Z11zStAYdMqKrbXue",
+      "tx_hash": "ETvDNgL3nNNTijCgd8zjxkr67FPRJJUUW3tizqDsveMT",
+      "time": "2026-12-26T09:06:10.104Z",
+      "block_height": 230757141,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "E6uNuXNRFGQVM3nX9D7jZcMyydmnbzzTTmQy2Gq4fnoB",
+      "tx_hash": "3JTa2YSfkWqXZFJ36NQgkhLSM9K3hpysJVKRDH6Dxext",
+      "time": "2026-12-26T09:02:45.753Z",
+      "block_height": 230756784,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "GuFgW6tjK8iAu6cyD5uL8wDiqfFtrd32gYe5uiC3zZ6g",
+      "tx_hash": "BRP7V8ouSResSkXz1SyEGrMVRProuqsbJH8HjQQ2VfG1",
+      "time": "2026-12-26T07:57:43.099Z",
+      "block_height": 230749989,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "3MYn6bzycSLc2ZzqRMJMm4R1AjBGgLXkGoQgzJLrn1ph",
+      "tx_hash": "4xW6j1fDycU4NfENsf8TNVGjgJXqJdi3keAHetot1hbu",
+      "time": "2026-12-26T07:47:42.947Z",
+      "block_height": 230748940,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "DHCuyd3Fo8evqi2vVmTNwqcABEHyHViwdt6VHtq4sUBV",
+      "tx_hash": "4Xo1opA4JLormDdQL5gzeutnRtLi8jvGL2xviqcSBEpx",
+      "time": "2026-12-26T06:12:47.256Z",
+      "block_height": 230739103,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "CrJP58yus66yWMnRLbqDBjAMWvYMcFoH6WmKpkAv96sC",
+      "tx_hash": "CGcS6An5n4MJ2dWo2V28sxeY8eiJvPhCPqgQEAX2ptc1",
+      "time": "2026-12-26T05:35:58.152Z",
+      "block_height": 230735295,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "FZMSYVr9Nan9bSiwSpPUVN1tynqih9askGonsHKYNVTo",
+      "tx_hash": "53Xoiwy6QU7JrGwSPZTKPATjJa9FvEeSfUgu48mCz1Yp",
+      "time": "2026-12-26T04:52:42.361Z",
+      "block_height": 230730848,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "93qktk3LWdVKNqMbjn7yQ6tyNFSztHCQWgf7cugCd1Qq",
+      "tx_hash": "2zebzRrVN3zxoSTCZtzsA2yfGtZu3ZD9shS19E76eKZU",
+      "time": "2026-12-26T03:57:41.808Z",
+      "block_height": 230725144,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "FVnBr3yPPVjdX6Tsoc8mhWQgKY2cZWN72AMrXcEx1Cad",
+      "tx_hash": "8d3xHqFpyuPem75ZSymLwdfrM5gpUj2YxeqUCtrRFSVj",
+      "time": "2026-12-26T03:52:45.142Z",
+      "block_height": 230724623,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "HBT9RPKRUjmoP9rahmKTBgYLJVXxnWhKcU5XY2xKKuLS",
+      "tx_hash": "2LDRE5NF2rWLQg7yrVK7jaZPnRRrnNXMtNDYmhsM3bhE",
+      "time": "2026-12-26T03:25:58.926Z",
+      "block_height": 230721849,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "9L1Yd7wMnrkMjvQiNXddDdxTXKzM1iF3fZVDkomFFwka",
+      "tx_hash": "GmbnaBiQD24B5XkY7dFkCC1bcXvnGhRuhcSPAjNm8Jm8",
+      "time": "2026-12-26T02:06:18.913Z",
+      "block_height": 230713624,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "BosvDQUpKS2UR3GW87EQqNtRpcgv1LxvqqeXAp5R8cHr",
+      "tx_hash": "Co95d9MncvUjsEEuXXDdMFmk6zPjc7GJjZNuMsRjQGW8",
+      "time": "2026-12-26T01:47:42.202Z",
+      "block_height": 230711705,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "C1sNuVshDNyyhtQEUUukCv2PiiRXRWqAj55d1CqAkyiV",
+      "tx_hash": "4s9KVqhrpRouJzo8iaKqqyDHDe38CL6SRtqUFj1yAkCe",
+      "time": "2026-12-26T00:05:56.149Z",
+      "block_height": 230701051,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "GQkFbPdDfCwENzyYF2LZnJyC8cCuMErRuRVpMxbTV7FR",
+      "tx_hash": "9Lu1pMoTEtWabKcAygsKD6XCskAdcLpmGzMC7RmJTMai",
+      "time": "2026-12-25T23:02:36.987Z",
+      "block_height": 230694455,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "Ct3GccSq3EfvNjtBs9y6Kew37uTSbnBr7N7mk32EgKbw",
+      "tx_hash": "5nx5KsgZgdsANSX2ptQ2TxQSxNZctkNT5uiEwnKQN1fr",
+      "time": "2026-12-25T21:45:54.021Z",
+      "block_height": 230686472,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
+      "receipt_id": "BKu5xfiC4W4DfnrJxDbKeSfPYLTYZr2CBxY4Wvdx2Njw",
+      "tx_hash": "2wwtEbKKxdgrDD3qKb5jXibSb2VE7PVB8eKJaj6jLBBA",
+      "time": "2026-12-25T19:37:44.763Z",
+      "block_height": 230673188,
+      "from": "intents.near",
+      "to": "buybacks.multisignature.near",
+      "actions": [
+        "TRANSFER"
+      ],
+      "deposit_near_approx": 0,
+      "success": null
+    },
+    {
       "receipt_id": "99Z7ZYhnzdUwS1JXy7NpD9neCTUdahofk3GThbkmok8c",
       "tx_hash": "HZLd7Smgn7uqPUL2LrXywNmuxeaHa1itb5fAgz2wQLPW",
       "time": "2026-12-25T19:16:13.299Z",
@@ -61256,7 +61490,7 @@
   ],
   "description": "Receipts (txns) and fungible-token events (ft_txns) involving the buyback wallet, from NearBlocks (no key). Receipt deposits are NearBlocks floats (approximate); FT deltas are exact smallest-unit strings. Balances come from the archival RPC.",
   "source": "https://api.nearblocks.io/v1/account/buybacks.multisignature.near/txns?per_page=100",
-  "updated_at": "2026-12-25T19:19:45.301Z",
+  "updated_at": "2026-12-26T11:54:36.976Z",
   "ft_txns": [
     {
       "event_index": "17832951238845625000050100000000001",
