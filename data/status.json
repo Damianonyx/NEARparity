@@ -1,104 +1,104 @@
 {
-  "generated_at": "2026-12-28T14:46:58.795Z",
+  "generated_at": "2026-12-28T23:23:30.477Z",
   "last_successful_refresh": "2026-11-21T20:06:36.546Z",
   "partial_refresh": true,
-  "consecutive_partial_runs": 71,
+  "consecutive_partial_runs": 72,
   "sources": {
     "near_archival_rpc": {
       "ok": true,
       "http_status": 200,
       "error": null,
-      "fetched_at": "2026-12-28T14:46:58.791Z",
+      "fetched_at": "2026-12-28T23:23:30.472Z",
       "url": "https://archival-rpc.mainnet.fastnear.com",
-      "calls": 19,
+      "calls": 11,
       "failures": 0,
-      "last_ok_at": "2026-12-28T14:46:58.791Z"
+      "last_ok_at": "2026-12-28T23:23:30.472Z"
     },
     "defillama_volume": {
       "ok": true,
       "http_status": 200,
       "error": null,
-      "fetched_at": "2026-12-28T14:46:47.044Z",
+      "fetched_at": "2026-12-28T23:23:21.242Z",
       "url": "https://api.llama.fi/summary/dexs/near-intents",
       "calls": 1,
       "failures": 0,
-      "last_ok_at": "2026-12-28T14:46:47.044Z"
+      "last_ok_at": "2026-12-28T23:23:21.242Z"
     },
     "defillama_fees": {
       "ok": true,
       "http_status": 200,
       "error": null,
-      "fetched_at": "2026-12-28T14:46:47.060Z",
+      "fetched_at": "2026-12-28T23:23:21.396Z",
       "url": "https://api.llama.fi/summary/fees/near-intents?dataType=dailyFees",
       "calls": 1,
       "failures": 0,
-      "last_ok_at": "2026-12-28T14:46:47.060Z"
+      "last_ok_at": "2026-12-28T23:23:21.396Z"
     },
     "defillama_revenue": {
       "ok": true,
       "http_status": 200,
       "error": null,
-      "fetched_at": "2026-12-28T14:46:47.077Z",
+      "fetched_at": "2026-12-28T23:23:22.020Z",
       "url": "https://api.llama.fi/summary/fees/near-intents?dataType=dailyRevenue",
       "calls": 1,
       "failures": 0,
-      "last_ok_at": "2026-12-28T14:46:47.077Z"
+      "last_ok_at": "2026-12-28T23:23:22.020Z"
     },
     "defillama_holders_revenue": {
       "ok": true,
       "http_status": 200,
       "error": null,
-      "fetched_at": "2026-12-28T14:46:47.097Z",
+      "fetched_at": "2026-12-28T23:23:22.162Z",
       "url": "https://api.llama.fi/summary/fees/near-intents?dataType=dailyHoldersRevenue",
       "calls": 1,
       "failures": 0,
-      "last_ok_at": "2026-12-28T14:46:47.097Z"
+      "last_ok_at": "2026-12-28T23:23:22.162Z"
     },
     "price_defillama_chart": {
       "ok": true,
       "http_status": 200,
       "error": null,
-      "fetched_at": "2026-12-28T14:46:47.818Z",
+      "fetched_at": "2026-12-28T23:23:22.731Z",
       "url": "https://coins.llama.fi/chart/coingecko:near?start=1769904000&span=331&period=1d&searchWidth=600",
       "calls": 1,
       "failures": 0,
-      "last_ok_at": "2026-12-28T14:46:47.818Z"
+      "last_ok_at": "2026-12-28T23:23:22.731Z"
     },
     "price_defillama_current": {
       "ok": true,
       "http_status": 200,
       "error": null,
-      "fetched_at": "2026-12-28T14:46:48.579Z",
+      "fetched_at": "2026-12-28T23:23:23.164Z",
       "url": "https://coins.llama.fi/prices/current/coingecko:near",
       "calls": 1,
       "failures": 0,
-      "last_ok_at": "2026-12-28T14:46:48.579Z"
+      "last_ok_at": "2026-12-28T23:23:23.164Z"
     },
     "nearblocks": {
       "ok": true,
       "http_status": 200,
       "error": null,
-      "fetched_at": "2026-12-28T14:46:39.972Z",
+      "fetched_at": "2026-12-28T23:23:15.313Z",
       "url": "https://api.nearblocks.io/v1/account/buybacks.multisignature.near/ft-txns?per_page=100",
       "calls": 2,
       "failures": 0,
-      "last_ok_at": "2026-12-28T14:46:39.972Z"
+      "last_ok_at": "2026-12-28T23:23:15.313Z"
     },
     "near_revenue_dashboard": {
       "ok": true,
       "http_status": 200,
       "error": null,
-      "fetched_at": "2026-12-28T14:46:49.825Z",
+      "fetched_at": "2026-12-28T23:23:23.993Z",
       "url": "https://revenue.near.org/",
       "calls": 1,
       "failures": 0,
-      "last_ok_at": "2026-12-28T14:46:49.825Z"
+      "last_ok_at": "2026-12-28T23:23:23.993Z"
     },
     "nearblocks_charts": {
       "ok": false,
       "http_status": 410,
       "error": "HTTP 410",
-      "fetched_at": "2026-12-28T14:46:58.359Z",
+      "fetched_at": "2026-12-28T23:23:30.177Z",
       "url": "https://api.nearblocks.io/v1/charts",
       "calls": 1,
       "failures": 1,
@@ -108,11 +108,11 @@
       "ok": true,
       "http_status": null,
       "error": null,
-      "fetched_at": "2026-12-28T14:46:53.333Z",
+      "fetched_at": "2026-12-28T23:23:25.297Z",
       "url": "https://bigquery.googleapis.com",
       "calls": 1,
       "failures": 0,
-      "last_ok_at": "2026-12-28T14:46:53.333Z"
+      "last_ok_at": "2026-12-28T23:23:25.297Z"
     }
   },
   "failed_groups": {
@@ -123,12 +123,12 @@
       "usage_new_accounts"
     ]
   },
-  "rpc_calls": 19,
+  "rpc_calls": 11,
   "rpc_usage": {
     "https://archival-rpc.mainnet.fastnear.com": {
-      "calls": 19,
+      "calls": 11,
       "failures": 0,
-      "served": 19
+      "served": 11
     },
     "https://archival-rpc.mainnet.near.org": {
       "calls": 0,
