@@ -1,18 +1,22 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T12:36:37.159Z",
+  "generated_at": "2027-01-02T18:57:21.356Z",
   "last_successful_refresh": "2026-11-21T20:06:36.546Z",
   "partial_refresh": true,
   "failed_groups": {
+    "nearblocks": "HTTP 500",
     "usage": "HTTP 410"
   },
   "notes": {
     "incomplete_metrics": [
+      "wallet_internal_transfers",
+      "wallet_net_excl_internal",
+      "coverage_wallet",
       "usage_new_accounts"
     ]
   },
   "health": {
-    "consecutive_partial_runs": 81,
+    "consecutive_partial_runs": 82,
     "rpc_fallback_calls_served": 0
   },
   "window": {
@@ -344,7 +348,7 @@
     },
     "epoch_checks": {
       "status": "flagged",
-      "epochs_checked": 1116,
+      "epochs_checked": 1117,
       "epochs_flagged": 4,
       "flagged": [
         {
@@ -420,7 +424,7 @@
       "change_pct": 0.18329204607031396
     },
     "intents_gross_fees": {
-      "value": 10537574,
+      "value": 10774314,
       "unit": "USD",
       "period_start": "2026-12-03T00:00:00.000Z",
       "period_end": "2027-01-02T00:00:00.000Z",
@@ -433,7 +437,7 @@
       "days_present": 30
     },
     "intents_net_revenue": {
-      "value": 2075625,
+      "value": 2070785,
       "unit": "USD",
       "period_start": "2026-12-03T00:00:00.000Z",
       "period_end": "2027-01-02T00:00:00.000Z",
@@ -446,7 +450,7 @@
       "days_present": 30
     },
     "intents_holders_revenue": {
-      "value": 2075625,
+      "value": 2070785,
       "unit": "USD",
       "period_start": "2026-12-03T00:00:00.000Z",
       "period_end": "2027-01-02T00:00:00.000Z",
@@ -459,7 +463,7 @@
       "days_present": 30
     },
     "net_revenue_capture_rate": {
-      "value": 4.140072228099513,
+      "value": 4.130418292738356,
       "unit": "basis points",
       "period_start": "2026-12-03T00:00:00.000Z",
       "period_end": "2027-01-02T00:00:00.000Z",
@@ -507,10 +511,10 @@
       "reported_by": "DefiLlama"
     },
     "price_current": {
-      "value": 2.45123925,
+      "value": 2.5472,
       "unit": "USD",
-      "period_start": "2027-01-02T12:35:48.000Z",
-      "period_end": "2027-01-02T12:35:48.000Z",
+      "period_start": "2027-01-02T18:57:02.000Z",
+      "period_end": "2027-01-02T18:57:02.000Z",
       "source": "DefiLlama coins API: https://coins.llama.fi/prices/current/coingecko:near",
       "method": "Latest price for coingecko:near.",
       "status": "measured",
@@ -519,7 +523,7 @@
       "reported_by": "DefiLlama"
     },
     "buyback_proxy_near": {
-      "value": 796552.6367220148,
+      "value": 794643.9807337368,
       "unit": "NEAR",
       "period_start": "2026-12-03T00:00:00.000Z",
       "period_end": "2027-01-02T00:00:00.000Z",
@@ -557,7 +561,10 @@
       "status": "measured",
       "reason": null,
       "source_type": "onchain",
-      "transfers": 0
+      "transfers": 0,
+      "stale": true,
+      "stale_since": "2027-01-02T12:36:37.159Z",
+      "stale_reason": "nearblocks failed this run: HTTP 500"
     },
     "wallet_net_excl_internal": {
       "value": 612001.7109020024,
@@ -571,7 +578,10 @@
       "source_type": "onchain",
       "derived": true,
       "wallet": "buybacks.multisignature.near",
-      "wallet_label": "revenue wallet listed on revenue.near.org"
+      "wallet_label": "revenue wallet listed on revenue.near.org",
+      "stale": true,
+      "stale_since": "2027-01-02T12:36:37.159Z",
+      "stale_reason": "nearblocks failed this run: HTTP 500"
     },
     "verified_purchases": {
       "value": 1239.794088332365,
@@ -645,7 +655,7 @@
       }
     },
     "coverage_proxy": {
-      "value": 0.2962456171686679,
+      "value": 0.2955357695765025,
       "unit": "ratio",
       "period_start": "2026-12-03T00:00:00.000Z",
       "period_end": "2027-01-02T00:00:00.000Z",
@@ -664,7 +674,10 @@
       "method": "Net accumulation of the revenue wallet listed on revenue.near.org, excluding transfers from NEAR's other listed revenue wallets, ÷ measured issuance, same 30 UTC days. Not verified purchases.",
       "status": "proxy",
       "reason": null,
-      "source_type": "derived"
+      "source_type": "derived",
+      "stale": true,
+      "stale_since": "2027-01-02T12:36:37.159Z",
+      "stale_reason": "nearblocks failed this run: HTTP 500"
     },
     "usage_active_accounts": {
       "value": 67244.06666666667,
@@ -755,6 +768,9 @@
     }
   },
   "stale": {
+    "wallet_internal_transfers": "2027-01-02T12:36:37.159Z",
+    "wallet_net_excl_internal": "2027-01-02T12:36:37.159Z",
+    "coverage_wallet": "2027-01-02T12:36:37.159Z",
     "usage_new_accounts": "2026-11-21T20:06:36.546Z"
   },
   "simulator": {
@@ -762,14 +778,14 @@
     "label": "Conditional scenario under the stated assumptions. Not a prediction and not a supply-neutrality threshold.",
     "defaults": {
       "daily_issuance_near": 89627.50170336937,
-      "price_usd": 2.45123925,
-      "net_revenue_capture_bps": 4.140072228099513,
+      "price_usd": 2.5472,
+      "net_revenue_capture_bps": 4.130418292738356,
       "buyback_allocation_pct": 100,
       "observed_avg_daily_volume_usd": 167116649.63333333
     },
     "default_result": {
       "finite": true,
-      "value": 530663326.5081773,
+      "value": 552726518.6196585,
       "reason": null
     },
     "period_start": "2026-12-03T00:00:00.000Z",
@@ -1818,7 +1834,7 @@
       "issuance_near": 529084.3742630044,
       "supply_change_near": 523861.7356932763,
       "derived_burns_near": 5222.638569728097,
-      "buyback_proxy_near": 131951.8006596796,
+      "buyback_proxy_near": 130043.14467140156,
       "buyback_proxy_status": "proxy",
       "wallet_net_near": 99030.78378169842,
       "wallet_internal_near": 0,
@@ -1846,11 +1862,12 @@
     "inbound_by_counterparty": {},
     "outbound_recent": [],
     "staking_pools": [],
+    "stale": true,
     "note": "Inbound transfers from intents.near are native_withdraw intents from many accounts inside NEAR Intents; they are consistent with NEAR bought there, but transfers alone do not show the swap. Receipt amounts are approximate (NearBlocks floats)."
   },
   "official_dashboard": {
     "source": "NEAR revenue dashboard (official): https://revenue.near.org/",
-    "fetched_at": "2027-01-02T12:36:28.476Z",
+    "fetched_at": "2027-01-02T18:57:15.254Z",
     "wallet_breakdown": [
       {
         "account": "buybacks.multisignature.near",
@@ -1874,15 +1891,15 @@
       "share_pct": 48.2
     },
     "onchain_now": {
-      "block_height": 231799345,
-      "block_time": "2027-01-02T12:36:22.300Z",
-      "total_near": 3142896.33496892,
-      "native_near": 3142896.33496892,
+      "block_height": 231837497,
+      "block_time": "2027-01-02T18:57:10.032Z",
+      "total_near": 3144790.0475572236,
+      "native_near": 3144790.0475572236,
       "wnear_near": 0,
       "intents_wnear_near": 0,
       "staked_near": 0
     },
-    "difference_near": 503617.7866645106,
+    "difference_near": 505511.49925281433,
     "note": "The dashboard attributes captured revenue to wallets; on-chain holdings can differ (other inflows, outflows, timing). Neither figure alone proves purchases."
   },
   "onchain_trace": {
